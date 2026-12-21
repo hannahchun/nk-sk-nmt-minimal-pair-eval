@@ -1,0 +1,650 @@
+{"textbook": "ComputerTextbook1", "line": 1, "source": "지금은 정보시대, 콤퓨터의 시대이다.", "output": "지금은 정보시대, 컴퓨터의 시대이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 2, "source": "그러므로 모든 현대과학기술은 정보과학과 콤퓨터기술에 기초하여 발전하고있다.", "output": "그러므로 모든 현대 과학 기술은 정보 과학과 컴퓨터 기술에 기초하여 발전하고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 3, "source": "위대한 령도자 김정일대원수님의 현명한 령도에 의하여 오늘 우리 나라에서는 정보과학기술이 매우 빠른 속도로 발전하고있으며 인민경제 여러 부문의 정보화, 콤퓨터화가 높은 수준에서 실현되고있다.", "output": "위대한 지도자 김정일대원수님의 현명한 영도에 의하여 오늘 우리 나라에서는 정보과학기술이 매우 빠른 속도로 발전하고 있으며 인민경제 여러 부문의 정보화, 컴퓨터화가 높은 수준에서 실현되고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 4, "source": "위대한 령도자 김정일대원수님께서는 우리 학생들이 사회주의강성대국의 밝은 앞날을 떠메고나갈 훌륭한 인재들로 자라나도록 크나큰 사랑과 은정을 베풀어주시였다.", "output": "위대한 영도자 김정일대원수님께서는 우리 학생들이 사회주의강성대국의 밝은 앞날을 떠메고 나갈 훌륭한 인재들로 자라나도록 크나큰 사랑과 은정을 베풀어 주셨다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 5, "source": "1학년 콤퓨터에서는 콤퓨터를 능숙하게 다루기 위하여 나서는 기초적인 지식들과 우리 식의 조작체계 붉은별에서 그림그리기, 문서입력방법 그리고 콤퓨터선전물만들기와 자료관리방법에 대하여 배운다.", "output": "1학년 컴퓨터에서는 컴퓨터를 능숙하게 다루기 위하여 나서는 기초적인 지식들과 우리 식의 조작 체계 붉은별에서 그림 그리기, 문서 입력 방법 그리고 컴퓨터 선전물 만들기와 자료 관리 방법에 대하여 배운다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 6, "source": "먼저 콤퓨터란 무엇이며 무엇에 의하여 동작하는가에 대하여 배우고 붉은별의 화상편집기에서 그림그리기와 가공방법에 대하여 배운다.", "output": "먼저 컴퓨터란 무엇이며 무엇에 의하여 동작하는가에 대하여 배우고 붉은별의 이미지 편집기에서 그림 그리기와 가공 방법에 대하여 배운다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 7, "source": "그리고 우리 식의 통합사무처리프로그람 우리에서 문서편집프로그람 글을 리용하여 여러가지 문서입력방법에 대하여 배우며 선전물제작프로그람 선전물을 리용하여 여러가지 콤퓨터선전물을 만드는 방법과 파일과 서류철관리, 각종 기억장치를 다루는 방법에 대하여 배운다.", "output": "그리고 우리 식의 통합사무처리프로그램 우리에서 문서편집프로그램 글을 이용하여 여러 가지 문서 입력 방법에 대하여 배우며 선전물 제작 프로그램 선전물을 이용하여 여러 가지 컴퓨터 선전물을 만드는 방법과 파일과 폴더 관리, 각종 기억 장치를 다루는 방법에 대하여 배운다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 8, "source": "우리는 콤퓨터에 대한 학습을 열심히 하여 사회주의조선을 과학과 기술로 떠메고나갈 유능한 인재로 튼튼히 준비해나가야 한다.", "output": "우리는 컴퓨터에 대한 학습을 열심히 하여 사회주의 조선을 과학과 기술로 떠메고 나갈 유능한 인재로 튼튼히 준비해 나가야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 9, "source": "콤퓨터는 인류가 달성한 과학기술의 가장 큰 성과의 하나로서 비록 그 발전력사는 짧으나 콤퓨터가 하는 일은 대단히 많다.", "output": "컴퓨터는 인류가 달성한 과학기술의 가장 큰 성과의 하나로서 비록 그 발전역사는 짧으나 컴퓨터가 하는 일은 대단히 많다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 10, "source": "콤퓨터는 연산속도가 대단히 빠르고 정확하다.", "output": "컴퓨터는 연산 속도가 대단히 빠르고 정확하다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 11, "source": "현재의 콤퓨터는 간단한 더하기, 덜기, 곱하기, 나누기와 같은 계산 하나를 백만 분의 1초동안에, 지어는 10억분의 1초라는 매우 짧은 순간에 수행한다.", "output": "현재의 컴퓨터는 간단한 더하기, 빼기, 곱하기, 나누기와 같은 계산 하나를 백만 분의 1초 동안에, 심지어는 10억 분의 1초라는 매우 짧은 순간에 수행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 12, "source": "사람은 오래동안 계산을 하거나 복잡한 계산을 하면 실수도 하게 되고 싫증도 느끼게 되지만 콤퓨터는 어렵고 복잡하고 많은 량의 계산이라도 정확히 수행한다.", "output": "사람은 오랫동안 계산을 하거나 복잡한 계산을 하면 실수도 하게 되고 싫증도 느끼게 되지만 컴퓨터는 어렵고 복잡하고 많은 양의 계산이라도 정확히 수행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 13, "source": "콤퓨터는 많은 자료를 기억하고 손실없이 보관하며 매우 빨리 처리할수 있다.", "output": "컴퓨터는 많은 자료를 기억하고 손실 없이 보관하며 매우 빨리 처리할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 14, "source": "콤퓨터는 매우 방대한 기억능력을 가지고있다.", "output": "컴퓨터는 매우 방대한 기억 능력을 가지고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 15, "source": "실례로 빛디스크 한장에 몇년분의 로동신문의 자료를 기억시킬수 있다.", "output": "사례로 광디스크 한 장에 몇 년분의 노동신문의 자료를 기억시킬 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 16, "source": "이 정도의 자료를 신문으로 보관하기 위해서는 일정한 장소를 요구하지만 빛디스크를 리용하면 아주 간편하게, 정확하게 보관할수 있다.", "output": "이 정도의 자료를 신문으로 보관하기 위해서는 일정한 장소를 요구하지만 광디스크를 이용하면 아주 간편하게, 정확하게 보관할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 17, "source": "콤퓨터에 일단 자료가 기억되면 그것을 지워버리지 않는 한 절대로 없어지지 않으며 정확하게 기억된다.", "output": "컴퓨터에 일단 자료가 기억되면 그것을 지워버리지 않는 한 절대로 없어지지 않으며 정확하게 기억된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 18, "source": "콤퓨터는 기억된 자료를 가지고 매우 빠르고도 정확한 비교와 판단을 진행하며 이러한 기능을 리용하여 필요한 자료들을 찾아내고 정돈하며 또 없애버리거나 인쇄도 해낸다.", "output": "컴퓨터는 기억된 자료를 가지고 매우 빠르고도 정확한 비교와 판단을 진행하며 이러한 기능을 이용하여 필요한 자료들을 찾아내고 정돈하며 또 없애 버리거나 인쇄도 해낸다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 19, "source": "도서관에 있는 많은 책들가운데서 필요한 책들을 찾는다든가 학과경연순위를 내는 등 이러한 일들은 품이 많이 들지만 콤퓨터를 리용하면 매우 쉽게 할수 있다.", "output": "도서관에 있는 많은 책들 가운데서 필요한 책들을 찾는다든가 학과경연순위를 내는 등 이러한 일들은 품이 많이 들지만 컴퓨터를 이용하면 매우 쉽게 할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 20, "source": "콤퓨터는 사람이 구상한대로 여러가지 도형과 그림들을 그리고 가공할수 있다.", "output": "컴퓨터는 사람이 구상한 대로 여러 가지 도형과 그림들을 그리고 가공할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 21, "source": "실례로 도형의 이동과 회전, 모양변화, 색갈의 변화 등으로 사진이나 영화화면들을 마음대로 만들어낼수 있고 흑색으로 찍은 낡은 사진을 천연색으로 만든다든가 배경을 바꾸는것과 같이 화상을 가공할수 있으며 새로운 그림도 창작할수 있다.", "output": "실례로 도형의 이동과 회전, 모양변화, 색깔의 변화 등으로 사진이나 영화화면들을 마음대로 만들어낼 수 있고 흑색으로 찍은 낡은 사진을 천연색으로 만든다든가 배경을 바꾸는 것과 같이 화상을 가공할 수 있으며 새로운 그림도 창작할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 22, "source": "우리가 매일 보는 TV의 순서와 과학영화의 장면들, 도적을 쳐부신 소년과 같은 아동영화장면들, 룡의 생김새와 움직임을 그려내는것과 같이 상상하기 어려운 장면, 눈으로 보기 힘든 장면들도 콤퓨터를 리용하여 쉽게 만들어내고있다.", "output": "우리가 매일 보는 TV의 순서와 과학영화의 장면들, 도적을 쳐부순 소년과 같은 아동영화장면들, 용의 생김새와 움직임을 그려내는 것과 같이 상상하기 어려운 장면, 눈으로 보기 힘든 장면들도 컴퓨터를 이용하여 쉽게 만들어내고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 23, "source": "콤퓨터로는 소리의 높이, 길이, 박자, 음색 등을 만들어 소리를 여러가지로 낼수 있으며 물체의 움직임도 그려낼수 있다.", "output": "컴퓨터로는 소리의 높이, 길이, 박자, 음색 등을 만들어 소리를 여러 가지로 낼 수 있으며 물체의 움직임도 그려 낼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 24, "source": "따라서 영화도 볼수 있고 음악도 감상할수 있다.", "output": "따라서 영화도 볼 수 있고 음악도 감상할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 25, "source": "콤퓨터로는 또한 우리 글과 여러 나라 글자들, 여러가지 기호들로 이루어진 각종 형식의 문서들을 작성할수 있을뿐만아니라 도형이나 그림을 그려넣는것과 같은 여러가지 문서작업을 자유롭게 할수 있다.", "output": "컴퓨터로는 또한 우리 글과 여러 나라 글자들, 여러 가지 기호들로 이루어진 각종 형식의 문서들을 작성할 수 있을 뿐만 아니라 도형이나 그림을 그려 넣는 것과 같은 여러 가지 문서 작업을 자유롭게 할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 26, "source": "또한 완성된 문서를 인쇄기를 통하여 종이에 인쇄할수 있으며 기억장치에 보관해두었다가 리용할수 있게 한다.", "output": "또한 완성된 문서를 인쇄기를 통하여 종이에 인쇄할 수 있으며 기억장치에 보관해두었다가 이용할 수 있게 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 27, "source": "지금은 신문과 잡지, 교과서, 참고서, 보고서와 같은것들을 다 콤퓨터로 작성하여 인쇄해내고있다.", "output": "지금은 신문과 잡지, 교과서, 참고서, 보고서와 같은 것들을 다 컴퓨터로 작성하여 인쇄해 내고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 28, "source": "콤퓨터로는 바둑이나 장기, 윷놀이, 탑쌓기, 자동차운전을 비롯한 여러가지 재미나는 유희오락도 할수 있다.", "output": "컴퓨터로는 바둑이나 장기, 윷놀이, 탑쌓기, 자동차운전을 비롯한 여러 가지 재미나는 유희오락도 할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 29, "source": "이것을 여러대의 콤퓨터를 련결하고 할수도 있으며 다른 기재들을 련결하여 할수도 있다.", "output": "이것을 여러 대의 컴퓨터를 연결하고 할 수도 있으며 다른 기재들을 연결하여 할 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 30, "source": "례하면 자동차운전오락을 발전시켜 콤퓨터와 자동차모의훈련기재를 련결하여 건반과 마우스로만 하던 자동차의 운전을 실지 자동차의 운전대와 제동기, 변속기 등을 동작시키면서 화면을 보면서 할수 있다.", "output": "예를 들면 자동차운전오락을 발전시켜 컴퓨터와 자동차모의훈련기재를 연결하여 건반과 마우스로만 하던 자동차의 운전을 실제 자동차의 운전대와 제동기, 변속기 등을 동작시키면서 화면을 보면서 할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 31, "source": "최근에는 지능발달뿐아니라 육체적인 훈련도 할수 있는 유희오락들도 많이 출현하고있다.", "output": "최근에는 지능 발달뿐 아니라 육체적인 훈련도 할 수 있는 유희오락들도 많이 출현하고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 32, "source": "콤퓨터로는 많은 사람들사이의 정보교환을 활발하게 진행할수 있다.", "output": "컴퓨터로는 많은 사람들 사이의 정보 교환을 활발하게 진행할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 33, "source": "사회가 발전하면서 사람들사이의 자료의 전달과 교환은 더욱더 활발해지고 그 량도 방대해졌으며 전화나 전보와 같은 통신수단으로써는 사람들의 수요를 충족시킬수 없게 되였다.", "output": "사회가 발전하면서 사람들 사이의 자료의 전달과 교환은 더욱더 활발해지고 그 양도 방대해졌으며 전화나 전보와 같은 통신수단으로써는 사람들의 수요를 충족시킬 수 없게 되었다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 34, "source": "오늘에 와서 콤퓨터가 통신수단으로 리용되면서부터 이 요구를 실현할수 있게 되였다.", "output": "오늘에 와서 컴퓨터가 통신수단으로 이용되면서부터 이 요구를 실현할 수 있게 되었다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 35, "source": "콤퓨터들사이의 통신을 실현하기 위하여 서로 련결한것을 콤퓨터망이라고 한다.", "output": "컴퓨터들 사이의 통신을 실현하기 위하여 서로 연결한 것을 컴퓨터망이라고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 36, "source": "콤퓨터들과 전화통신망을 련결하여 멀리 지방에서도 인민대학습당의 자료도 찾아보고 열람도 할수 있으며 다른 동무의 콤퓨터에 있는 신문과 잡지의 기사들, 영화나 소설작품 등을 마음대로 보고 임의의 시간에 자료를 보내거나 받을수 있게 되였다.", "output": "컴퓨터들과 전화통신망을 연결하여 멀리 지방에서도 인민대학습당의 자료도 찾아보고 열람도 할 수 있으며 다른 동무의 컴퓨터에 있는 신문과 잡지의 기사들, 영화나 소설작품 등을 마음대로 보고 임의의 시간에 자료를 보내거나 받을 수 있게 되었다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 37, "source": "또한 한자리에 모이지 않고 멀리서도 콤퓨터에 마주앉아 듣거나 보기도 하고 말도 하면서 회의도 할수 있으며 앉은 자리에서 매 공장들의 생산량을 순간에 알아보고 그에 맞는 계획을 세워 지시도 내려보낼수 있다.", "output": "또한 한자리에 모이지 않고 멀리서도 컴퓨터에 마주앉아 듣거나 보기도 하고 말도 하면서 회의도 할 수 있으며 앉은 자리에서 각 공장들의 생산량을 순간에 알아보고 그에 맞는 계획을 세워 지시도 내려보낼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 38, "source": "이것은 콤퓨터기능에 통신기술을 결합하여 이루어지는것으로서 오늘날 정보화 사회에서 매우 중요한 역할을 하고있다.", "output": "이것은 컴퓨터 기능에 통신 기술을 결합하여 이루어지는 것으로서 오늘날 정보화 사회에서 매우 중요한 역할을 하고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 39, "source": "콤퓨터는 그 자체로도 많은 일을 할뿐아니라 다른 장치와 련결할수 있어 가정과 교육, 병원, 상점, 공장에서뿐아니라 군사분야에 이르기까지 리용범위가 더욱 더 넓어지고있다.", "output": "컴퓨터는 그 자체로도 많은 일을 할 뿐 아니라 다른 장치와 연결할 수 있어 가정과 교육, 병원, 상점, 공장에서뿐 아니라 군사 분야에 이르기까지 이용 범위가 더욱 더 넓어지고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 40, "source": "최신과학기술의 종합체인 광명성 2호와 같은 인공지구위성들도 콤퓨터를 리용하여 발사하고 조종하며 움직이고있다.", "output": "최신과학기술의 종합체인 광명성 2호와 같은 인공지구위성들도 컴퓨터를 이용하여 발사하고 조종하며 움직이고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 41, "source": "현재 정보사회에서 콤퓨터가 리용되지 않는 분야는 거의 없다.", "output": "현재 정보사회에서 컴퓨터가 이용되지 않는 분야는 거의 없다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 42, "source": "우리가 학습하고 생활하며 일하는데 필요한 새로운 지식이나 자료 즉 계산값이나 문서, 그림이나 사진, 음성, 영화 등을 통털어서 정보라고 한다.", "output": "우리가 학습하고 생활하며 일하는 데 필요한 새로운 지식이나 자료 즉 계산값이나 문서, 그림이나 사진, 음성, 영화 등을 통틀어서 정보라고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 43, "source": "이러한 정보들은 수많은 자료들을 모아서 사람들에게 필요한 형태로 만들어놓은것으로서 거기서 또 새로운 형태의 정보를 만들어낼수 있다.", "output": "이러한 정보들은 수많은 자료들을 모아서 사람들에게 필요한 형태로 만들어 놓은 것으로서 거기서 또 새로운 형태의 정보를 만들어 낼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 44, "source": "콤퓨터는 바로 이런 여러가지 자료들을 모아서 정보를 만들어내며 그것을 다시 가공하고 저장하며 유익하게 써먹도록 하는 기계이므로 정보처리기계라고 할수 있다.", "output": "컴퓨터는 바로 이런 여러 가지 자료들을 모아서 정보를 만들어 내며 그것을 다시 가공하고 저장하며 유익하게 써먹도록 하는 기계이므로 정보 처리 기계라고 할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 45, "source": "콤퓨터를 처음 만들었을 때에는 과학기술계산만을 목적으로 하였기때문에 계산하는 도구라는 의미에서 콤퓨터라고 하였다.", "output": "컴퓨터를 처음 만들었을 때에는 과학기술계산만을 목적으로 하였기 때문에 계산하는 도구라는 의미에서 컴퓨터라고 하였다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 46, "source": "그러나 오늘 콤퓨터는 단순한 수값계산만이 아니라 우리 생활에 필요한 모든 정보들을 능숙하게 처리하는 정보처리기계로서 사람들의 활동에서 중요한 역할을 하고있다.", "output": "그러나 오늘 컴퓨터는 단순한 수치 계산만이 아니라 우리 생활에 필요한 모든 정보들을 능숙하게 처리하는 정보 처리 기계로서 사람들의 활동에서 중요한 역할을 하고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 47, "source": "고유한 의미에서의 콤퓨터라고 할수 있는 첫 콤퓨터는 1946년에 출현한 전자관식콤퓨터 에니아크이다.", "output": "고유한 의미에서의 컴퓨터라고 할 수 있는 첫 컴퓨터는 1946년에 출현한 전자관식 컴퓨터 에니악이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 48, "source": "당시 이 기계는 많은 량의 계산만을 정확하고 빠르게 진행하였다.", "output": "당시 이 기계는 많은 양의 계산만을 정확하고 빠르게 진행하였다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 49, "source": "실례로 더하기계산을 1초동안에 5000번 이상 매우 정확히 할수 있었다.", "output": "예로 덧셈을 1초 동안에 5000번 이상 매우 정확히 할 수 있었다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 50, "source": "이와 같이 콤퓨터는 인간이 살아가는데 필요한 계산을 보다 더 정확하고 빨리 하려는데 기본목적을 두고 생겨났다.", "output": "이와 같이 컴퓨터는 인간이 살아가는 데 필요한 계산을 보다 더 정확하고 빨리 하려는 데 기본 목적을 두고 생겨났다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 51, "source": "처음에 콤퓨터는 인간의 머리로 계산하기 어려운 복잡한 계산을 목적으로 하여 생겨났기때문에 계산하는 도구로 불리우게 되였다.", "output": "처음에 컴퓨터는 인간의 머리로 계산하기 어려운 복잡한 계산을 목적으로 하여 생겨났기 때문에 계산하는 도구로 불리게 되었다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 52, "source": "콤퓨터지원수업: 교과서와 칠판대신 콤퓨터를 리용하여 교육을 받는 수업이다.", "output": "컴퓨터지원수업: 교과서와 칠판 대신 컴퓨터를 이용하여 교육을 받는 수업이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 53, "source": "학습자료를 콤퓨터화면으로 보여주고 학생이 건반이나 마우스로 응답하는 방식으로 수업이 진행된다.", "output": "학습자료를 컴퓨터화면으로 보여 주고 학생이 키보드나 마우스로 응답하는 방식으로 수업이 진행된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 54, "source": "콤퓨터관리수업: 콤퓨터를 리용하여 수업에 필요한 정보를 보관관리하며 성적평가, 질의응답 등을 진행하는 수업이다.", "output": "컴퓨터관리수업: 컴퓨터를 이용하여 수업에 필요한 정보를 보관관리하며 성적평가, 질의응답 등을 진행하는 수업이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 55, "source": "콤퓨터원격교육: 멀리 떨어져있는 곳에서 콤퓨터통신망을 리용하여 대화를 나누고 학습을 진행하는 교육이다.", "output": "컴퓨터원격교육: 멀리 떨어져 있는 곳에서 컴퓨터통신망을 이용하여 대화를 나누고 학습을 진행하는 교육이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 56, "source": "오늘의 콤퓨터는 방대한 량의 정보를 만능적으로 처리하는 만능정보처리기계로 불리우고있다.", "output": "오늘의 컴퓨터는 방대한 양의 정보를 만능적으로 처리하는 만능 정보 처리 기계로 불리고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 57, "source": "콤퓨터의 정보처리과정은 사람의 정보처리과정을 그대로 모방한것이라고 할수 있다.", "output": "컴퓨터의 정보처리과정은 사람의 정보처리과정을 그대로 모방한 것이라고 할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 58, "source": "그림에서 보는것처럼 사람은 우선 눈과 귀로 정보를 보고 듣는다.", "output": "그림에서 보는 것처럼 사람은 우선 눈과 귀로 정보를 보고 듣는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 59, "source": "다음 정보의 처리를 진행하며 필요한 결과나 자료, 정보를 기억하고 요구에 따라 결과를 말하거나 글로 쓴다.", "output": "다음 정보의 처리를 진행하며 필요한 결과나 자료, 정보를 기억하고 요구에 따라 결과를 말하거나 글로 쓴다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 60, "source": "이 모든 동작들은 뇌수에 의하여 조종된다.", "output": "이 모든 동작들은 뇌수에 의하여 조종된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 61, "source": "그리고 사람의 말이나 글에 의하여 정보들이 외부에 전송된다.", "output": "그리고 사람의 말이나 글에 의하여 정보들이 외부에 전송된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 62, "source": "여기서 제일 핵이라고 볼수 있는 기능은 뇌수의 조종 및 통제기능이다.", "output": "여기서 제일 핵이라고 볼 수 있는 기능은 뇌수의 조종 및 통제 기능이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 63, "source": "콤퓨터는 건반이나 마우스, 마이크 등과 같은 입력장치를 리용하여 자료를 받아들이며 중앙처리장치에서 자료를 가공처리하여 하드디스크나 CD와 같은 기억장치에 기억시키며 화면이나 인쇄기, 고성기와 같은 출력장치에 내보낸다.", "output": "컴퓨터는 자판이나 마우스, 마이크 등과 같은 입력장치를 이용하여 자료를 받아들이며 중앙처리장치에서 자료를 가공처리하여 하드디스크나 CD와 같은 기억장치에 기억시키며 화면이나 프린터, 스피커와 같은 출력장치에 내보낸다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 64, "source": "그리고 콤퓨터망을 통하여 다른 곳에 보내기도 하고 받기도 한다.", "output": "그리고 컴퓨터망을 통하여 다른 곳에 보내기도 하고 받기도 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 65, "source": "콤퓨터는 자료를 받아들이는 입력기능, 자료를 가공처리하는 연산기능, 입력된 자료나 처리된 결과를 기억시켜두는 기억기능, 처리결과를 내보내주는 출력기능, 이 모든 동작들과 기능을 종합적으로 지휘하는 조종기능을 가지고있다.", "output": "컴퓨터는 자료를 받아들이는 입력기능, 자료를 가공처리하는 연산기능, 입력된 자료나 처리된 결과를 기억시켜 두는 기억기능, 처리결과를 내보내 주는 출력기능, 이 모든 동작들과 기능을 종합적으로 지휘하는 조종기능을 가지고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 66, "source": "콤퓨터의 기본기능중에서 핵이라고 볼수 있는 기능은 콤퓨터의 모든 장치들을 총체적으로 조종해주는 조종기능이다.", "output": "컴퓨터의 기본 기능 중에서 핵이라고 볼 수 있는 기능은 컴퓨터의 모든 장치들을 총체적으로 조종해 주는 조종 기능이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 67, "source": "이외에 통신기능은 콤퓨터의 기본기능을 확장시켜주는 기능이다.", "output": "이외에 통신 기능은 컴퓨터의 기본 기능을 확장시켜 주는 기능이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 68, "source": "즉 입력자료를 다른 콤퓨터로부터 받을수 있고 다른 콤퓨터에서 자료를 처리하게 할수도 있으며 처리된 정보를 다른 콤퓨터에로 전달하고 기억하게 해준다.", "output": "즉 입력자료를 다른 컴퓨터로부터 받을 수 있고 다른 컴퓨터에서 자료를 처리하게 할 수도 있으며 처리된 정보를 다른 컴퓨터에로 전달하고 기억하게 해준다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 69, "source": "콤퓨터는 이러한 기능을 가지고있기때문에 그 어느 기계도 대신할수 없는 정보처리기계로서 여러가지 많은 일을 한다.", "output": "컴퓨터는 이러한 기능을 가지고 있기 때문에 그 어느 기계도 대신할 수 없는 정보처리기계로서 여러 가지 많은 일을 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 70, "source": "콤퓨터는 무엇에 의하여 동작하겠는가?", "output": "컴퓨터는 무엇에 의하여 동작하겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 71, "source": "그것은 콤퓨터를 비롯한 장치들과 함께 프로그람이 있기때문이다.", "output": "그것은 컴퓨터를 비롯한 장치들과 함께 프로그램이 있기 때문이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 72, "source": "다시말하여 콤퓨터의 모든 동작순서와 처리내용은 프로그람에 의해 결정되며 프로그람이 실행되는 과정이 바로 콤퓨터의 동작과정인것이다.", "output": "다시 말하여 컴퓨터의 모든 동작 순서와 처리 내용은 프로그램에 의해 결정되며 프로그램이 실행되는 과정이 바로 컴퓨터의 동작 과정인 것이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 73, "source": "따라서 프로그람은 콤퓨터의 동작지시문들을 묶어놓은것이라고 말할수 있다.", "output": "따라서 프로그램은 컴퓨터의 동작지시문들을 묶어 놓은 것이라고 말할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 74, "source": "콤퓨터장치와 프로그람은 서로 련관되여있으며 이것들이 잘 결합되여야만 콤퓨터의 기능을 제대로 발휘할수 있다.", "output": "컴퓨터장치와 프로그램은 서로 연관되어 있으며 이것들이 잘 결합되어야만 컴퓨터의 기능을 제대로 발휘할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 75, "source": "이러한 프로그람들은 바로 사람이 만들어내는것이며 얼마나 고급한 프로그람들을 만들어내는가 하는것은 사람들자신이 얼마나 높은 창조성을 발휘하는가에 달려 있다.", "output": "이러한 프로그램들은 바로 사람이 만들어 내는 것이며 얼마나 고급한 프로그램들을 만들어 내는가 하는 것은 사람들 자신이 얼마나 높은 창조성을 발휘하는가에 달려 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 76, "source": "결국 콤퓨터란 오직 프로그람대로만 움직이는 기계이며 프로그람이 없이는 아무런 일도 할수 없는 쇠붙이에 불과하다.", "output": "결국 컴퓨터란 오직 프로그램대로만 움직이는 기계이며 프로그램이 없이는 아무런 일도 할 수 없는 쇠붙이에 불과하다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 77, "source": "그러므로 콤퓨터를 가지고 보다 많은 일을 하자면 프로그람을 능숙하게 작성하고 잘 다룰줄 알아야 한다.", "output": "그러므로 컴퓨터를 가지고 보다 많은 일을 하자면 프로그램을 능숙하게 작성하고 잘 다룰 줄 알아야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 78, "source": "콤퓨터유희란 사람들이 콤퓨터다루기를 익히고 지능을 높이며 콤퓨터로 정서생활을 즐기게 할 목적으로 만들어진 프로그람들을 가리키는 말이다.", "output": "컴퓨터게임이란 사람들이 컴퓨터 다루기를 익히고 지능을 높이며 컴퓨터로 정서생활을 즐기게 할 목적으로 만들어진 프로그램들을 가리키는 말이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 79, "source": "콤퓨터유희에는 여러가지가 있다.", "output": "컴퓨터게임에는 여러 가지가 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 80, "source": "우선 장기나 바둑과 같이 자기와 적이 있으며 판우에서 점령지역을 먼저 차지하거나 어떤 목적지까지 먼저 도달하면 이기게 되는것이 있다.", "output": "우선 장기나 바둑과 같이 자기와 적이 있으며 판 위에서 점령 지역을 먼저 차지하거나 어떤 목적지까지 먼저 도달하면 이기게 되는 것이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 81, "source": "또한 가정 용전자유희의 대부분에서 볼수 있는것처럼 주인공이 화면에서 적과 싸우는 과정을 눈으로 보면서 손으로 조종하는 활동유희도 있으며 숨겨진 보물이나 어떤 비밀을 찾아내는 탐험유희나 모든 조건을 사용자가 선택하면서 작전하고 조종하여나가는 역할유희, 실제적인 비행사훈련이나 자동차운전훈련을 목적으로 하는 모의유희 등도 있다.", "output": "또한 가정용 전자 게임의 대부분에서 볼 수 있는 것처럼 주인공이 화면에서 적과 싸우는 과정을 눈으로 보면서 손으로 조종하는 액션 게임도 있으며 숨겨진 보물이나 어떤 비밀을 찾아내는 탐험 게임이나 모든 조건을 사용자가 선택하면서 작전하고 조종해 나가는 역할 게임, 실제적인 비행사 훈련이나 자동차 운전 훈련을 목적으로 하는 모의 게임 등도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 82, "source": "그러나 이런 유희들속에는 해로운것도 있다.", "output": "그러나 이런 유희들 속에는 해로운 것도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 83, "source": "제국주의자들이 사람들을 나쁜 사상에 물젖게 하려고 퍼뜨리는 불건전한 유희는 절대로 하지 말아야 한다.", "output": "제국주의자들이 사람들을 나쁜 사상에 물들게 하려고 퍼뜨리는 불건전한 놀이는 절대로 하지 말아야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 84, "source": "또한 한갖 흥미거리로 시간이나 보내는 유희는 아무런 쓸모도 없다.", "output": "또한 한갓 흥밋거리로 시간이나 보내는 유희는 아무런 쓸모도 없다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 85, "source": "필요한 유희라고 해도 실지로 배워야 할 내용들을 내놓고는 지나치게 거기에 정신을 팔아도 안된다.", "output": "필요한 유희라고 해도 실제로 배워야 할 내용들을 내놓고는 지나치게 거기에 정신을 팔아도 안 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 86, "source": "우리는 콤퓨터유희도 어떤 형태로 유희가 만들어지며 어떻게 하면 우리 나라의 프로그람기술의 위력이 더욱 훌륭히 발휘될수 있는 유희프로그람을 만들겠는가 하는 관점에서 관찰하여야 한다.", "output": "우리는 컴퓨터게임도 어떤 형태로 게임이 만들어지며 어떻게 하면 우리나라의 프로그램기술의 위력이 더욱 훌륭히 발휘될 수 있는 게임프로그램을 만들겠는가 하는 관점에서 관찰하여야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 87, "source": "붉은별조작체계에 갖추어져있는 콤퓨터유희들에 대하여 보기로 한다.", "output": "붉은별운영체제에 갖추어져 있는 컴퓨터게임들에 대하여 보기로 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 88, "source": "그림과 같이 푸른색알을 선택하여 찰칵한다.", "output": "그림과 같이 파란색 알을 선택하여 찰칵한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 89, "source": "이 오락은 알들을 색갈별로 없애는 지능오락으로서 한번에 가능한껏 많은 알들을 없애야 한다.", "output": "이 오락은 알들을 색깔별로 없애는 지능오락으로서 한 번에 가능한 한 많은 알들을 없애야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 90, "source": "수직 혹은 수평으로 2알이상 련이어 놓여있는 같은 색알들을 찰칵하여 없앨수 있다.", "output": "수직 혹은 수평으로 2알 이상 연이어 놓여 있는 같은 색 알들을 클릭하여 없앨 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 91, "source": "아래와 같이 누런색알을 찰칵하여 없앤다.", "output": "아래와 같이 노란색알을 찰칵하여 없앤다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 92, "source": "이제 붉은색알을 찰칵하여 련이어있는 붉은색알들을 없앤다.", "output": "이제 붉은색 알을 클릭하여 연이어 있는 붉은색 알들을 없앤다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 93, "source": "색알들이 없어지면 그우의 알들이 아래로 내려오며 수직으로 쌓여있던 알들이 모두 없어질 때에는 오른쪽에 있던 알들이 공간을 메우면서 왼쪽으로 옮겨간다.", "output": "색알들이 없어지면 그 위의 알들이 아래로 내려오며 수직으로 쌓여 있던 알들이 모두 없어질 때에는 오른쪽에 있던 알들이 공간을 메우면서 왼쪽으로 옮겨간다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 94, "source": "다음 푸른색알을 아래와 같이 없앤다.", "output": "다음 푸른색 알을 아래와 같이 없앤다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 95, "source": "다음 누런색알을 없애면 왼쪽으로 밀리는것을 볼수 있다.", "output": "다음 누런색알을 없애면 왼쪽으로 밀리는 것을 볼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 96, "source": "이런 방법으로 색알들을 더는 없앨수 없을 때까지 계속한다.", "output": "이런 방법으로 색알들을 더는 없앨 수 없을 때까지 계속한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 97, "source": "알들을 더이상 없앨수 없을 때 오락은 끝나게 된다.", "output": "알들을 더 이상 없앨 수 없을 때 오락은 끝나게 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 98, "source": "점수는 남아있는 알들의 수에 따라 낮아진다.", "output": "점수는 남아 있는 알들의 수에 따라 낮아진다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 99, "source": "득점수는 다음과 같이 계산된다.", "output": "득점수는 다음과 같이 계산된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 100, "source": "없어진 알들의 개수에서 2를 빼고 그 차를 두제곱하여 점수를 준다.", "output": "없어진 알들의 개수에서 2를 빼고 그 차를 두제곱하여 점수를 준다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 101, "source": "즉 처음 18개의 알들이 없어졌다면 256점을 준다.", "output": "즉 처음 18개의 알들이 없어졌다면 256점을 준다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 102, "source": "따라서 많은 점수를 받으려면 가능한껏 한번에 많은 알들을 모아 없애야 한다.", "output": "따라서 많은 점수를 받으려면 가능한 한 한 번에 많은 알들을 모아 없애야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 103, "source": "만일 모든 알들을 다 없애였다면 1000점을 더 받을수 있다.", "output": "만일 모든 알들을 다 없앴다면 1000점을 더 받을 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 104, "source": "이것은 지뢰를 찾아내는 지능단련유희이다.", "output": "이것은 지뢰를 찾아내는 지능단련놀이이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 105, "source": "마우스로 임의의 칸을 찰칵한다.", "output": "마우스로 임의의 칸을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 106, "source": "거기에 지뢰가 없으면 수자가 나타나는데 이 수자는 이웃에 있는 8개의 칸들에 숨어있는 지뢰들의 개수이다.", "output": "거기에 지뢰가 없으면 숫자가 나타나는데 이 숫자는 이웃에 있는 8개의 칸들에 숨어 있는 지뢰들의 개수이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 107, "source": "또 다른 칸을 찰칵해본다.", "output": "또 다른 칸을 찰칵해 본다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 108, "source": "만약 그 칸에 지뢰가 있다면 그것이 터지면서 끝나게 된다.", "output": "만약 그 칸에 지뢰가 있다면 그것이 터지면서 끝나게 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 109, "source": "제일 왼쪽우에 있는 1자가 있는 왼쪽옆의 칸을 오른쪽찰칵한다.", "output": "제일 왼쪽 위에 있는 1자가 있는 왼쪽 옆의 칸을 오른쪽 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 110, "source": "그러면 그 칸에는 붉은 기발이 나타난다.", "output": "그러면 그 칸에는 붉은 깃발이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 111, "source": "기발을 꽂은 칸은 찰칵하여도 지뢰가 터지지 않는다.", "output": "깃발을 꽂은 칸은 클릭하여도 지뢰가 터지지 않는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 112, "source": "이런 방법으로 지뢰가 있을만 한 곳을 표시하면서 모든 칸을 조사한다.", "output": "이런 방법으로 지뢰가 있을 만한 곳을 표시하면서 모든 칸을 조사한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 113, "source": "그것은 옆칸들에 표시된 수자들을 잘 따져보면 알수 있다.", "output": "그것은 옆 칸들에 표시된 숫자들을 잘 따져 보면 알 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 114, "source": "이것은 기초원자들을 맞추어 화학분자를 형성하는 지능유희이다.", "output": "이것은 기초원자들을 맞추어 화학분자를 형성하는 지능유희이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 115, "source": "오른쪽칸에 있는 화학분자모형대로 원자들을 맞추어야 한다.", "output": "오른쪽 칸에 있는 화학 분자 모형대로 원자들을 맞추어야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 116, "source": "왼쪽아래에 있는 H라고 표시한 원자를 찰칵한다.", "output": "왼쪽 아래에 있는 H라고 표시한 원자를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 117, "source": "원자를 찰칵하면 원자의 주위에 화살표들이 나타난다.", "output": "원자를 클릭하면 원자의 주위에 화살표들이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 118, "source": "이 화살표들은 그 원자가 움직일수 있는 방향이다.", "output": "이 화살표들은 그 원자가 움직일 수 있는 방향이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 119, "source": "화살표를 찰칵한다.", "output": "화살표를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 120, "source": "또는 건반에서 같은 방향의 화살건을 누른다.", "output": "또는 건반에서 같은 방향의 화살표 키를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 121, "source": "그러면 원자는 벽체나 다른 원자와 부딪칠 때까지 화살표방향으로 움직인다.", "output": "그러면 원자는 벽체나 다른 원자와 부딪칠 때까지 화살표 방향으로 움직인다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 122, "source": "이런 방법으로 다른 원자들도 움직여본다.", "output": "이런 방법으로 다른 원자들도 움직여 본다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 123, "source": "만일 두 원자가 서로 맞는 이음부와 마주치면 하나의 분자를 형성한다.", "output": "만일 두 원자가 서로 맞는 이음부와 마주치면 하나의 분자를 형성한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 124, "source": "원자들은 한번에 하나씩 움직일수 있다.", "output": "원자들은 한 번에 하나씩 움직일 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 125, "source": "형성한 분자가 오른쪽칸에서 보여준 구조와 꼭 같으면 그 회전은 끝난다.", "output": "형성한 분자가 오른쪽 칸에서 보여준 구조와 꼭 같으면 그 회전은 끝난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 126, "source": "전자수산기는 우리가 일반적으로 학습과 생활에서 리용하는 전자수판과 같은것이다.", "output": "전자수산기는 우리가 일반적으로 학습과 생활에서 이용하는 전자수판과 같은 것이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 127, "source": "그러면 아래와 같이 전자수산기가 펼쳐진다.", "output": "그러면 아래와 같이 전자 주판이 펼쳐진다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 128, "source": "2+5×4를 계산하여보자.", "output": "2+5×4를 계산해 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 129, "source": "마우스로 전자수산기에서 2를 찰칵하거나 건반에서 수자 2를 누른다.", "output": "마우스로 전자계산기에서 2를 클릭하거나 키보드에서 숫자 2를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 130, "source": "전자수산기에서 +를 찰칵하거나 건반에서 +를 누른다.", "output": "전자계산기에서 +를 클릭하거나 건반에서 +를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 131, "source": "전자수산기에서 5를 찰칵하거나 건반에서 수자 5를 누른다.", "output": "전자계산기에서 5를 찰칵하거나 건반에서 숫자 5를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 132, "source": "그다음 전자수산기에서 ×를 찰칵하거나 건반에서 *건을 누른다.", "output": "그다음 전자수산기에서 ×를 찰칵하거나 건반에서 *건을 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 133, "source": "다음 전자수산기에서 4를 찰칵하거나 건반에서 수자 4를 누르고 전자수산기에서 =를 찰칵하거나 건반에서 Enter건을 누른다.", "output": "다음 전자계산기에서 4를 클릭하거나 건반에서 숫자 4를 누르고 전자계산기에서 =를 클릭하거나 건반에서 Enter키를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 134, "source": "그러면 전자수산기의 표시기에 22이라는 답이 현시된다.", "output": "그러면 전자계산기의 표시기에 22이라는 답이 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 135, "source": "8×100+500/5를 계산하여보자.", "output": "8×100+500/5를 계산해 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 136, "source": "전자수산기에서 8을 찰칵하거나 건반에서 수자 8을 누른다.", "output": "전자수산기에서 8을 찰칵하거나 건반에서 숫자 8을 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 137, "source": "전자수산기에서 ×를 찰칵하거나 건반에서 *건을 누른다.", "output": "전자 수산기에서 ×를 찰칵하거나 건반에서 *건을 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 138, "source": "전자수산기에서 1, 0, 0을 차례로 찰칵하거나 건반에서 수자 1, 0, 0을 차례로 누른다.", "output": "전자계산기에서 1, 0, 0을 차례로 찰칵하거나 건반에서 숫자 1, 0, 0을 차례로 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 139, "source": "그다음 전자수산기에서 +를 찰칵하거나 건반에서 +를 누른다.", "output": "그다음 전자계산기에서 +를 찰칵하거나 건반에서 +를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 140, "source": "전자수산기에서 5, 0, 0을 차례로 찰칵하거나 건반에서 수자 5, 0, 0을 차례로 누른다.", "output": "전자계산기에서 5, 0, 0을 차례로 찰칵하거나 건반에서 숫자 5, 0, 0을 차례로 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 141, "source": "그다음 전자수산기에서 /를 찰칵하거나 건반에서 /건을 누른다.", "output": "그다음 전자계산기에서 /를 클릭하거나 키보드에서 /키를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 143, "source": "전자수산기에서 =를 찰칵하거나 건반에서 Enter건을 누른다.", "output": "전자계산기에서 =를 찰칵하거나 건반에서 Enter키를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 144, "source": "그러면 전자수산기의 표시기에 900이라는 답이 현시된다.", "output": "그러면 전자계산기의 표시기에 900이라는 답이 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 145, "source": "계산식이 긴 경우 입력하던중 잘못 입력하는 때가 있을수 있다.", "output": "계산식이 긴 경우 입력하던 중 잘못 입력하는 때가 있을 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 146, "source": "이때는 처음부터 다시 입력할것이 아니라 C와 AC단추를 리용하면 된다.", "output": "이때는 처음부터 다시 입력할 것이 아니라 C와 AC 버튼을 이용하면 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 147, "source": "C단추는 이전 연산수들과 연산자들을 그대로 유지하면서 표시기의 수값을 0으로 만들며 AC단추는 이전 연산수들과 연산자들을 모두 없애면서 표시기의 수값을 0으로 만든다.", "output": "C버튼은 이전 피연산자들과 연산자들을 그대로 유지하면서 표시기의 수치를 0으로 만들며 AC버튼은 이전 피연산자들과 연산자들을 모두 없애면서 표시기의 수치를 0으로 만든다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 148, "source": "어떤 식을 계산하는 경우 먼저 계산한 결과를 기억해야 하는 경우도 있다.", "output": "어떤 식을 계산하는 경우 먼저 계산한 결과를 기억해야 하는 경우도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 149, "source": "이때 기억단추인 MS단추를 찰칵하면 현재 표시기에 나와있는 수값이 기억되며 되살리려면 MR단추를, 기억된 내용을 지우려면 MC단추를 찰칵하면 된다.", "output": "이때 기억단추인 MS단추를 클릭하면 현재 표시기에 나와 있는 수값이 기억되며 되살리려면 MR단추를, 기억된 내용을 지우려면 MC단추를 클릭하면 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 150, "source": "M+단추는 본래 기억되여있는 내용과 현재 표시기에 나타난 내용을 더하여 보관한다.", "output": "M+단추는 본래 기억되어 있는 내용과 현재 표시기에 나타난 내용을 더하여 보관한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 151, "source": "전자수산기에서는 편집차림표나 건반을 리용하여 복사, 자르기, 붙이기를 할수 있는것이 전자수판에 비하여 더 가지고있는 기능들이다.", "output": "전자수산기에서는 편집메뉴나 건반을 이용하여 복사, 자르기, 붙이기를 할 수 있는 것이 전자수판에 비하여 더 가지고 있는 기능들이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 152, "source": "복사: 표시기에 표시된 결과를 그대로 유지하면서 출력된 수가 오림판에 보관된다.", "output": "복사: 표시기에 표시된 결과를 그대로 유지하면서 출력된 수가 오림판에 보관된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 153, "source": "자르기: 표시기에 표시된 결과를 지우고 0을 표시하면서 출력된 수가 오림판에 보관된다.", "output": "자르기: 표시기에 표시된 결과를 지우고 0을 표시하면서 출력된 수가 오림판에 보관된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 154, "source": "붙이기: 오림판의 수값내용이 표시기에 표시된다.", "output": "붙여넣기: 오림판의 숫자값 내용이 표시기에 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 155, "source": "오림판이란 복사나 자르기로 선택한 내용을 림시 보관하는 기억장소이다.", "output": "클립보드란 복사나 자르기로 선택한 내용을 임시 보관하는 기억장소이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 156, "source": "또한 전자수산기는 설정차림표에 삼각함수계산과 같은 과학자용환경과 통계계산환경, 론리계산환경을 가지고있으며 상수차림표에는 수학, 물리학에서 나오는 여러가지 상수들을 가지고있다.", "output": "또한 전자계산기는 설정메뉴에 삼각함수계산과 같은 과학자용 환경과 통계계산 환경, 논리계산 환경을 가지고 있으며 상수메뉴에는 수학, 물리학에서 나오는 여러 가지 상수들을 가지고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 157, "source": "다매체재생기 별무리는 여러가지 음성 및 영상자료로 이루어진 다매체작품들을 콤퓨터에서 재생시키는 프로그람이다.", "output": "다매체재생기 별무리는 여러 가지 음성 및 영상자료로 이루어진 다매체작품들을 컴퓨터에서 재생시키는 프로그램이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 158, "source": "탁상면의 과제띠에서 다매체재생기 별무리 그림기호를 찰칵한다.", "output": "바탕화면의 작업표시줄에서 멀티미디어 재생기 별무리 아이콘을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 159, "source": "비데오창문의 아래에 나타난 다매체재생기에서 왼쪽아래에 있는 파일열기단추를 찰칵하여 파일선택창문을 열거나 아래와 같이 오른쪽찰칵하여 파일열기차림표를 펼친다.", "output": "비디오창의 아래에 나타난 멀티미디어재생기에서 왼쪽 아래에 있는 파일열기 버튼을 클릭하여 파일선택창을 열거나 아래와 같이 오른쪽 클릭하여 파일열기 메뉴를 펼친다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 160, "source": "여러 제목들을 련속하여 재생시키려면 다음과 같이 한다.", "output": "여러 제목들을 연속하여 재생시키려면 다음과 같이 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 161, "source": "다매체재생기에서 파일열기단추의 오른쪽에 있는 재생목록단추를 찰칵하여 재생목록창문을 펼친다.", "output": "멀티미디어 재생기에서 파일열기 단추의 오른쪽에 있는 재생목록 단추를 클릭하여 재생목록 창문을 펼친다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 162, "source": "서류철구조목록에서 해당한 서류철을 찰칵하여 선택하면 파일들칸에 선택된 서류철안의 파일들이 현시된다.", "output": "폴더구조목록에서 해당한 폴더를 클릭하여 선택하면 파일들칸에 선택된 폴더안의 파일들이 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 163, "source": "여기서 마우스를 끌기하여 여러개를 선택할수 있다.", "output": "여기서 마우스를 드래그하여 여러 개를 선택할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 164, "source": "다음 추가단추를 찰칵하면 선택된 파일들의 이름들이 선택된 파일들칸에 나타난다.", "output": "다음 추가 단추를 클릭하면 선택된 파일들의 이름들이 선택된 파일들 칸에 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 165, "source": "확인단추를 찰칵하면 선택된 파일들이 차례로 재생된다.", "output": "확인 버튼을 클릭하면 선택된 파일들이 차례로 재생된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 166, "source": "화상열람기는 화상파일들을 콤퓨터에서 화면으로 볼수 있게 하는 프로그람이다.", "output": "이미지 뷰어는 이미지 파일들을 컴퓨터에서 화면으로 볼 수 있게 하는 프로그램이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 167, "source": "선택된 서류철에 있는 화상파일들을 화상열람기창문에서 한눈에 볼수 있다.", "output": "선택된 서류철에 있는 화상파일들을 화상열람기창문에서 한눈에 볼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 168, "source": "파일목록칸에서 보고싶은 화상파일을 두번찰칵한다.", "output": "파일 목록 칸에서 보고 싶은 이미지 파일을 두 번 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 169, "source": "화상열람기는 현시될 그림이 화면보다 크면 자동적으로 화면 크기에 알맞게 축소시켜 현시한다.", "output": "이미지 뷰어는 표시될 그림이 화면보다 크면 자동적으로 화면 크기에 알맞게 축소시켜 표시한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 170, "source": "화상파일을 보는 방식에는 일반, 수정, 흐름식보기의 3가지가 있다.", "output": "이미지 파일을 보는 방식에는 일반, 수정, 흐름식 보기의 3가지가 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 171, "source": "보기방식은 설정차림표의 화상열람기 편성을 찰칵하여 나타나는 편성대화칸에서 선택할수 있다.", "output": "보기 방식은 설정 메뉴의 이미지 뷰어 설정을 클릭하여 나타나는 설정 대화 상자에서 선택할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 172, "source": "일반표쪽을 찰칵하면 다음의 선택칸들이 있다.", "output": "일반 표 쪽을 클릭하면 다음의 선택칸들이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 173, "source": "완전화면방식: 이것을 선택하면 그림이 전체 화면에 나타난다.", "output": "전체 화면 방식: 이것을 선택하면 그림이 전체 화면에 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 174, "source": "이때 나머지공간은 배경색으로 채운다.", "output": "이때 나머지 공간은 배경색으로 채운다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 175, "source": "다음 화상을 미리적재: 이것을 선택하면 사용자가 현재 그림을 보고있는 동안 서류철에서 다음화상파일을 읽어들인다.", "output": "다음 이미지를 미리 로드: 이것을 선택하면 사용자가 현재 그림을 보고 있는 동안 폴더에서 다음 이미지 파일을 읽어 들인다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 176, "source": "흐름식보기에서 그림 선택의 원활성을 보장한다.", "output": "플로우 보기에서 그림 선택의 원활성을 보장한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 177, "source": "마지막 서류철 기억하기: 마지막으로 현시된 화상파일의 서류철경로를 보관한다.", "output": "마지막 폴더 기억하기: 마지막으로 표시된 이미지 파일의 폴더 경로를 보관한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 178, "source": "배경색: 그림을 완전화면방식으로 표시할 때 그림표시구역밖의 빈 공간을 채우는 색갈을 나타낸다.", "output": "배경색: 그림을 전체 화면 방식으로 표시할 때 그림 표시 구역 밖의 빈 공간을 채우는 색깔을 나타낸다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 179, "source": "수정표쪽을 찰칵하면 다음의 선택칸들이 있다.", "output": "수정표 쪽을 클릭하면 다음의 선택 칸들이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 180, "source": "크다면 화면크기로 화상축소: 화상이 화면의 크기보다 큰 경우에 화면크기에 맞추어 현시된다.", "output": "크다면 화면 크기로 화상 축소: 화상이 화면의 크기보다 큰 경우에 화면 크기에 맞추어 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 181, "source": "작다면 화면크기로 화상확대: 화상이 화면의 크기보다 작은 경우에 지정된 수값으로 확대한다.", "output": "작다면 화면 크기로 화상 확대: 화상이 화면의 크기보다 작은 경우에 지정된 수치로 확대한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 182, "source": "수직방향으로 반전: 화상을 수직방향으로 뒤집어준다.", "output": "수직 방향으로 반전: 화상을 수직 방향으로 뒤집어 준다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 183, "source": "수평방향으로 반전: 화상을 수평방향으로 뒤집어준다.", "output": "수평 방향으로 반전: 화상을 수평 방향으로 뒤집어 준다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 184, "source": "화상회전: 화상을 각이한 각도로 회전시킨다.", "output": "화상회전: 화상을 각기 다른 각도로 회전시킨다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 185, "source": "밝기, 대조도, 색상 등을 조절할수 있다.", "output": "밝기, 대조도, 색상 등을 조절할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 186, "source": "흐름식보기표쪽을 찰칵하면 다음 선택칸들이 있다.", "output": "흐름식 보기 표쪽을 클릭하면 다음 선택칸들이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 187, "source": "현재 화상에서 시작: 선택된 화상으로부터 흐름식보기가 시작되고 선택하지 않으면 첫 화상으로부터 흐름식보기가 시작된다.", "output": "현재 이미지에서 시작: 선택된 이미지로부터 슬라이드쇼가 시작되고 선택하지 않으면 첫 이미지로부터 슬라이드쇼가 시작된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 188, "source": "화상들사이의 지연시간: 현시되는 화상들사이의 지연시간이 변한다.", "output": "영상들 사이의 지연 시간: 표시되는 영상들 사이의 지연 시간이 변한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 189, "source": "반복: 흐름식보기의 반복회수를 지정한다. 만일 0을 설정하면 흐름식보기가 사용자에 의해 중지될 때까지 계속 반복된다.", "output": "반복: 흐름식보기의 반복횟수를 지정한다. 만일 0을 설정하면 흐름식보기가 사용자에 의해 중지될 때까지 계속 반복된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 190, "source": "화상을 흐름식으로 보려면 흐름식보기를 설정하고 파일차림표의 흐름식보기를 선택하여야 한다.", "output": "이미지를 스트리밍으로 보려면 스트리밍 보기를 설정하고 파일 메뉴의 스트리밍 보기를 선택하여야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 191, "source": "PDF열람기는 전자문서를 볼수 있게 하는 프로그람이다.", "output": "PDF 열람기는 전자 문서를 볼 수 있게 하는 프로그램이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 192, "source": "콤퓨터에서는 콤퓨터의 종류나 콤퓨터를 운영하는 기본프로그람인 붉은 별과 같은 조작체계들이 서로 다른 특성을 가지며 또 문서를 만드는 프로그람마다 자기의 고유한 문서형식을 가지며 각이한 나라들마다 자기의 언어체계를 리용하여 서술하므로 한 콤퓨터에서 작성한 문서를 일반적으로 서로 다른 종류의 콤퓨터, 서로 다른 조작체계, 다른 언어체계에서는 그대로 읽어보기가 곤난하다.", "output": "컴퓨터에서는 컴퓨터의 종류나 컴퓨터를 운영하는 기본 프로그램인 붉은 별과 같은 운영체제들이 서로 다른 특성을 가지며 또 문서를 만드는 프로그램마다 자기의 고유한 문서 형식을 가지며 각기 다른 나라들마다 자기의 언어 체계를 이용하여 서술하므로 한 컴퓨터에서 작성한 문서를 일반적으로 서로 다른 종류의 컴퓨터, 서로 다른 운영체제, 다른 언어 체계에서는 그대로 읽어 보기가 곤란하다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 193, "source": "콤퓨터의 종류나 조작체계의 종류에 관계없이 임의의 콤퓨터에서 읽어볼수 있는 문서를 전자문서라고 한다.", "output": "컴퓨터의 종류나 운영체제의 종류에 관계없이 임의의 컴퓨터에서 읽어 볼 수 있는 문서를 전자문서라고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 194, "source": "전자문서 즉 임의의 콤퓨터에서 열어볼수 있는 문서는 문자, 수자, 그림뿐만아니라 사진, 음성, 영화 등 여러가지 표현형태와 전달방식들을 다 포함한다.", "output": "전자문서 즉 임의의 컴퓨터에서 열어 볼 수 있는 문서는 문자, 숫자, 그림뿐만 아니라 사진, 음성, 영화 등 여러 가지 표현 형태와 전달 방식들을 다 포함한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 195, "source": "이러한 문서들을 인터네트를 통하여서도 열람할수도 있고 CD와 같은 디스크를 리용하여 배포도 하고 인쇄도 한다.", "output": "이러한 문서들을 인터넷을 통하여서도 열람할 수도 있고 CD와 같은 디스크를 이용하여 배포도 하고 인쇄도 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 196, "source": "이러한 문서들을 PDF문서라고도 한다.", "output": "이러한 문서들을 PDF 문서라고도 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 197, "source": "PDF란 영어로 Portable Document Format의 준말로서 말그대로 이동가능한 문서형식 즉 어데서나 볼수 있는 문서형식이라는 뜻이다.", "output": "PDF란 영어로 Portable Document Format의 준말로서 말 그대로 이동 가능한 문서 형식 즉 어디서나 볼 수 있는 문서 형식이라는 뜻이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 198, "source": "PDF파일은 파일의 확장자가 pdf인 파일을 말한다.", "output": "PDF 파일은 파일의 확장자가 pdf인 파일을 말한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 199, "source": "전자문서를 열려면 도구띠의 열기단추를 찰칵하여 나타나는 열기대화 칸에서 확장자가 pdf인 전자문서파일을 선택한다.", "output": "전자문서를 열려면 도구띠의 열기 단추를 클릭하여 나타나는 열기 대화 상자에서 확장자가 pdf인 전자문서 파일을 선택한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 200, "source": "열기단추를 찰칵하여 전자문서파일을 펼친다.", "output": "열기 버튼을 찰칵하여 전자문서 파일을 펼친다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 201, "source": "마우스굴개를 리용할수도 있다.", "output": "마우스를 이용할 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 202, "source": "한 화면씩 보려면 PageUp, PageDown건을 리용한다.", "output": "한 화면씩 보려면 PageUp, PageDown키를 이용한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 203, "source": "문서페지의 임의의 위치에서 마우스를 찰칵하고 끌기하여 문서를 아래우로 이동시킨다.", "output": "문서 페이지의 임의의 위치에서 마우스를 클릭하고 드래그하여 문서를 아래위로 이동시킨다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 204, "source": "Ctrl+Home, Ctrl+End건을 리용하여 첫 페지, 마지막 페지로 갈수 있다.", "output": "Ctrl+Home, Ctrl+End키를 이용하여 첫 페이지, 마지막 페이지로 갈 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 205, "source": "왼쪽의 간략화상칸에서 간략된 그림형식으로 현시되는 문서페지들가운데서 마음에 드는것을 선택하면 그 페지를 볼수 있다.", "output": "왼쪽의 간략화상칸에서 간략된 그림형식으로 표시되는 문서페이지들 가운데서 마음에 드는 것을 선택하면 그 페이지를 볼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 206, "source": "맨밑에 있는 페지번호칸에 페지번호를 입력하여 보려는 페지를 직접 펼칠수도 있다.", "output": "맨 밑에 있는 쪽번호칸에 쪽번호를 입력하여 보려는 쪽을 직접 펼칠 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 207, "source": "보기차림표의 확대, 축소지령을 리용하여 문서를 확대하여 볼수도 있고 축소하여 볼수도 있다.", "output": "보기메뉴의 확대, 축소명령을 이용하여 문서를 확대하여 볼 수도 있고 축소하여 볼 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 208, "source": "또는 도구띠의 확대축소도구를 리용하여 문서의 일정한 구역을 중심으로 확대하거나 축소할수 있다.", "output": "또는 도구띠의 확대축소도구를 이용하여 문서의 일정한 구역을 중심으로 확대하거나 축소할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 209, "source": "PDF열람기는 말그대로 열람하도록 표시만 할뿐 변경시키지는 못한다.", "output": "PDF 열람기는 말 그대로 열람하도록 표시만 할 뿐 변경시키지는 못한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 210, "source": "화상편집기는 붓과 색감을 가지고 종이우에 그림을 그리듯이 콤퓨터화면우에 여러가지 그림을 그릴수 있는 프로그람이다.", "output": "화상편집기는 붓과 색감을 가지고 종이 위에 그림을 그리듯이 컴퓨터 화면 위에 여러 가지 그림을 그릴 수 있는 프로그램이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 211, "source": "이제 윷놀이판과 말, 윷가락을 그리면서 화상편집기가 가지고있는 기능들에 대하여 보기로 한다.", "output": "이제 윷놀이판과 말, 윷가락을 그리면서 이미지편집기가 가지고 있는 기능들에 대하여 보기로 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 212, "source": "윷놀이는 우리 인민들이 즐겨하는 민속놀이의 하나이다.", "output": "윷놀이는 우리 인민들이 즐겨 하는 민속놀이의 하나이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 213, "source": "콤퓨터화면우에 그림을 그리자면 그림그리기프로그람인 화상편집기를 기동하여야 한다.", "output": "컴퓨터 화면 위에 그림을 그리자면 그림 그리기 프로그램인 이미지 편집기를 기동해야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 214, "source": "화상편집기를 기동하자면 시작차림표에서 응용프로그람 부분차림표의 화상 및 도형에 있는 화상편집기를 찰칵하여 실행시킨다.", "output": "이미지편집기를 기동하려면 시작메뉴에서 응용프로그램 하위메뉴의 이미지 및 도형에 있는 이미지편집기를 클릭하여 실행시킨다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 215, "source": "즉 아래의 그림과 같이 지령을 실행한다.", "output": "즉 아래의 그림과 같이 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 216, "source": "탁상면에 화상편집기 그림기호가 있는 경우 그것을 두번찰칵해도 된다.", "output": "바탕화면에 이미지편집기 아이콘이 있는 경우 그것을 두 번 클릭해도 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 217, "source": "먼저 윷놀이판을 그려보자.", "output": "먼저 윷놀이판을 그려 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 218, "source": "색칸에서 그리기색으로 푸른색을 찰칵하여 선택하고 배경색으로 재빛색을 오른쪽찰칵하여 선택한다.", "output": "색칸에서 전경색으로 파란색을 클릭하여 선택하고 배경색으로 회색을 오른쪽 클릭하여 선택한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 219, "source": "4각형도구를 선택하고 그림판에 적당한 크기의 4각형을 그린다.", "output": "4각형 도구를 선택하고 그림판에 적당한 크기의 4각형을 그린다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 220, "source": "보조도구칸에서 적당한 굵기와 경계선만그리기형식을 설정한다.", "output": "보조도구칸에서 적당한 굵기와 경계선만그리기 형식을 설정한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 221, "source": "선도구를 선택하여 4각형에 2개의 대각선을 그린다.", "output": "선도구를 선택하여 사각형에 두 개의 대각선을 그린다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 222, "source": "색칠된 도형을 그리는 다른 방법이 또 있는가?", "output": "색칠된 도형을 그리는 다른 방법이 또 있는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 223, "source": "새로운 색을 만들고 색감칸에 등록하자면 어떻게 하여야 하는가?", "output": "새로운 색을 만들고 색감칸에 등록하려면 어떻게 하여야 하는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 224, "source": "타원도구를 선택하고 윷놀이판의 먹임밭을 표시하는 원을 그린다.", "output": "타원 도구를 선택하고 윷놀이판의 먹임밭을 표시하는 원을 그린다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 225, "source": "보조도구칸에서 아낙을 배경색으로 칠하기형식을 설정한다.", "output": "보조도구칸에서 아낙을 배경색으로 칠하기 형식을 설정한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 226, "source": "그림판에 꼭같은 그림을 여러개 배치하자면 어떻게 해야 하는가?", "output": "그림판에 똑같은 그림을 여러 개 배치하려면 어떻게 해야 하는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 227, "source": "Ctrl건을 누른 상태에서 선택된 원을 끌기하여 해당한 윷밭에 배치한다.", "output": "Ctrl키를 누른 상태에서 선택된 원을 드래그하여 해당 윷밭에 배치한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 228, "source": "네 정점과 가운데점에는 다른것보다 약간 크게 확대하여 배치한다.", "output": "네 정점과 가운데점에는 다른 것보다 약간 크게 확대하여 배치한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 229, "source": "윷놀이판이 완성되면 윷놀이판이라는 파일이름을 붙여 보관한다.", "output": "윷놀이판이 완성되면 윷놀이판이라는 파일 이름을 붙여 보관한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 230, "source": "파일차림표에서 다른 이름으로 보관지령을 실행한다.", "output": "파일 메뉴에서 다른 이름으로 저장 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 231, "source": "이때 나타나는 대화칸의 위치칸에 윷놀이판이라는 이름을 입력하고 보관단추를 찰칵하면 그려진 윷놀이판그림이 파일로 보관된다.", "output": "이때 나타나는 대화창의 위치칸에 윷놀이판이라는 이름을 입력하고 저장 단추를 클릭하면 그려진 윷놀이판 그림이 파일로 저장된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 232, "source": "선긋기를 하기 위해서는 도구칸에서 어떤 도구들이 리용가능하며 차이점은 무엇인가?", "output": "선긋기를 하기 위해서는 도구 칸에서 어떤 도구들이 이용 가능하며 차이점은 무엇인가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 233, "source": "도구칸과 색칸을 없애고 윷놀이판으로 화면전체를 채우려고 하는데 어떻게 하면 되는가?", "output": "도구 칸과 색 칸을 없애고 윷놀이판으로 화면 전체를 채우려고 하는데 어떻게 하면 되는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 234, "source": "Ctrl건을 누른 상태에서 그려지는 도형은 본래의 도형과 어떻게 차이나는가?", "output": "Ctrl키를 누른 상태에서 그려지는 도형은 본래의 도형과 어떻게 차이나는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 235, "source": "윷놀이판을 다른 방법으로 그려보아라.", "output": "윷놀이판을 다른 방법으로 그려 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 236, "source": "이제 새 그림판을 펼치고 윷말을 그려보자.", "output": "이제 새 그림판을 펼치고 윷말을 그려 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 237, "source": "색칸에서 붉은색을 찰칵하고 곡선도구와 선도구를 리용하여 그림판에 오른쪽과 같은 그림을 그린다.", "output": "색칸에서 붉은색을 찰칵하고 곡선도구와 선도구를 이용하여 그림판에 오른쪽과 같은 그림을 그린다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 238, "source": "그림을 선택한 다음 지름차림표에서 복사지령을 실행한다.", "output": "그림을 선택한 다음 바로 가기 메뉴에서 복사 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 239, "source": "또는 Ctrl+C건을 누른다.", "output": "또는 Ctrl+C 키를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 240, "source": "다시 지름차림표에서 붙이기지령을 실행하거나 Ctrl+V건을 누른다.", "output": "다시 바로가기 메뉴에서 붙이기 명령을 실행하거나 Ctrl+V 키를 누른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 241, "source": "그러면 꼭같은 그림이 하나 더 생긴것을 볼수 있다.", "output": "그러면 똑같은 그림이 하나 더 생긴 것을 볼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 242, "source": "복사된 그림을 선택하고 오른쪽찰칵하여 나타나는 지름차림표에서 반전지령을 실행시키면 선택부분 반전대화 칸이 나타나는데 수평방향을 선택하고 확인단추를 찰칵한다.", "output": "복사된 그림을 선택하고 오른쪽 클릭하여 나타나는 바로 가기 메뉴에서 반전 명령을 실행시키면 선택 부분 반전 대화 상자가 나타나는데 수평 방향을 선택하고 확인 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 243, "source": "그러면 반전된 그림이 얻어진다.", "output": "그러면 반전된 그림이 얻어진다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 244, "source": "이것을 마우스끌기하여 첫 그림과 나란히 놓는다.", "output": "이것을 마우스 드래그하여 첫 그림과 나란히 놓는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 245, "source": "원을 그려 윷말의 형태를 완성한 다음 붉은색으로 칠한다.", "output": "원을 그려 윷말의 형태를 완성한 다음 붉은색으로 칠한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 246, "source": "복사, 붙이기하는 방법으로 홍팀의 윷말 10개를 만든다.", "output": "복사, 붙이기하는 방법으로 홍팀의 윷말 10개를 만든다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 247, "source": "10개의 홍팀의 윷말들을 모두 선택하고 그것을 복사, 붙이기하는 방법으로 10개의 붉은 윷말을 또 만든다.", "output": "10개의 홍팀의 윷말들을 모두 선택하고 그것을 복사, 붙여넣기하는 방법으로 10개의 붉은 윷말을 또 만든다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 248, "source": "복사된 10개의 윷말을 선택한 상태에서 오른쪽 찰칵하여 나타나는 지름차림표에서 색반전지령을 실행한다.", "output": "복사된 10개의 윷말을 선택한 상태에서 오른쪽 클릭하여 나타나는 바로가기 메뉴에서 색반전 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 249, "source": "그러면 선택된 부분이 색반전된다.", "output": "그러면 선택된 부분이 색 반전된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 250, "source": "반전된다는것은 반대로 된다는것을 의미한다.", "output": "반전된다는 것은 반대로 된다는 것을 의미한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 251, "source": "즉 어떤 축을 기준으로 하여 대칭으로 뒤집히는것이다.", "output": "즉 어떤 축을 기준으로 하여 대칭으로 뒤집히는 것이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 252, "source": "선택된 부분이 색반전된다는것은 그 부분의 색이 반대되는 색으로 변한다는것을 의미한다.", "output": "선택된 부분이 색반전된다는 것은 그 부분의 색이 반대되는 색으로 변한다는 것을 의미한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 253, "source": "례를 들어 흰색은 검은색으로, 검은색은 흰색으로 변한다는것이다.", "output": "예를 들어 흰색은 검은색으로, 검은색은 흰색으로 변한다는 것이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 254, "source": "색칸에서 그리기색을 흰색으로 선택하고 도구칸에서 가득채우기도구를 선택한 다음 검은 부분을 찰칵한다.", "output": "색상 칸에서 그리기색을 흰색으로 선택하고 도구 칸에서 채우기 도구를 선택한 다음 검은 부분을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 255, "source": "그러면 청팀의 윷말들이 완성된다.", "output": "그러면 청팀의 윷말들이 완성된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 256, "source": "이제 홍팀과 청팀의 윷말들을 모두 선택하고 선택구역에서 오른쪽찰칵하여 나타나는 지름차림표에서 파일로 복사지령을 실행한다.", "output": "이제 홍팀과 청팀의 윷말들을 모두 선택하고 선택영역에서 오른쪽 클릭하여 나타나는 바로가기 메뉴에서 파일로 복사 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 257, "source": "그리고 이때 나타나는 파일로 복사대화칸의 위치칸에 파일이름을 윷말이라고 입력하고 보관단추를 찰칵한다.", "output": "그리고 이때 나타나는 파일로 복사 대화창의 위치 칸에 파일 이름을 윷말이라고 입력하고 저장 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 258, "source": "이렇게 하여 윷말들이 완성되였다.", "output": "이렇게 하여 윷말들이 완성되었다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 259, "source": "이제 보관시킨 윷놀이판을 그림판에 펼쳐놓고 거기에 윷말들을 배치하자.", "output": "이제 보관시킨 윷놀이판을 그림판에 펼쳐놓고 거기에 윷말들을 배치하자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 260, "source": "그림파일열기방법에는 몇가지가 있는가?", "output": "그림 파일 열기 방법에는 몇 가지가 있는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 261, "source": "파일차림표의 열기지령을 실행시켜 나타나는 대화칸을 리용하여 윷놀이판을 그림판에 꺼낸다.", "output": "파일메뉴의 열기명령을 실행시켜 나타나는 대화창을 이용하여 윷놀이판을 그림판에 꺼낸다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 262, "source": "편집차림표의 파일로부터 꺼내기지령을 실행시킨다.", "output": "편집 메뉴의 파일로부터 내보내기 명령을 실행시킨다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 263, "source": "이때 파일로부터 꺼내기대화칸이 나타난다.", "output": "이때 파일로부터 꺼내기 대화창이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 264, "source": "파일로부터 꺼내기대화칸에서 윷말이라는 파일을 선택하고 열기단추를 찰칵한다.", "output": "파일에서 꺼내기 대화창에서 윷말이라는 파일을 선택하고 열기 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 265, "source": "그러면 윷놀이판이 그려져있는 그림판에 선택된 윷말 20개가 덧그려지는데 이것을 끌기하여 필요한 곳에 이동시킨다.", "output": "그러면 윷놀이판이 그려져 있는 그림판에 선택된 윷말 20개가 덧그려지는데 이것을 끌기하여 필요한 곳에 이동시킨다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 266, "source": "아래와 같이 배치하고 파일차림표에서 보관지령을 실행한다.", "output": "아래와 같이 배치하고 파일 메뉴에서 저장 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 267, "source": "그러면 이 그림이 윷놀이판파일에 보관된다.", "output": "그러면 이 그림이 윷놀이판 파일에 보관된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 268, "source": "이제는 윷가락만 만들면 윷놀이도구가 완성되게 된다.", "output": "이제는 윷가락만 만들면 윷놀이 도구가 완성되게 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 269, "source": "새 그림판을 펼치고 윷가락들을 그려보자.", "output": "새 그림판을 펼치고 윷가락들을 그려 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 270, "source": "먼저 색칸에서 그리기색으로 밤색을 찰칵하여 선택하고 배경색으로 누런색을 오른쪽찰칵하여 선택한다.", "output": "먼저 색 칸에서 그리기 색으로 밤색을 클릭하여 선택하고 배경색으로 누런색을 오른쪽 클릭하여 선택한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 271, "source": "도구칸에서 타원도구를 선택하고 그림판에 윷가락의 형태를 그린다.", "output": "도구 칸에서 타원 도구를 선택하고 그림판에 윷가락의 형태를 그린다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 272, "source": "이때 보조도구는 윷놀이판의 먹임밭을 그릴 때와 같이 설정한다.", "output": "이때 보조도구는 윷놀이판의 말밭을 그릴 때와 같이 설정한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 273, "source": "련결선도구로 윷가락의 중간에 경계선을 긋고 가득채우기도구로 윷가락의 아래부분에 색을 주어 윷가락의 모양을 완성한다.", "output": "연결선 도구로 윷가락의 중간에 경계선을 긋고 채우기 도구로 윷가락의 아래 부분에 색을 주어 윷가락의 모양을 완성한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 274, "source": "선택도구를 리용하여 윷가락을 선택한 다음 선택구역안에서 오른쪽찰칵하여 나타나는 지름차림표에서 회전지령을 실행하거나 차림표띠의 선택차림표에서 회전지령을 실행하여 나타나는 선택부분회전대화칸에서 회전방향과 회전각도를 정해준다.", "output": "선택도구를 이용하여 윷가락을 선택한 다음 선택구역안에서 오른쪽클릭하여 나타나는 바로가기메뉴에서 회전명령을 실행하거나 메뉴띠의 선택메뉴에서 회전명령을 실행하여 나타나는 선택부분회전대화창에서 회전방향과 회전각도를 정해준다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 275, "source": "방향칸에서는 시계방향을 선택하고 각도칸에서 전용를 찰칵한 다음 그옆의 입력칸에 30이라고 입력한다.", "output": "방향칸에서는 시계 방향을 선택하고 각도칸에서 전용을 클릭한 다음 그 옆의 입력칸에 30이라고 입력한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 276, "source": "확인단추를 찰칵하면 윷가락이 시계바늘이 도는 방향으로 30도만큼 돌아간것을 볼수 있다.", "output": "확인 단추를 클릭하면 윷가락이 시계 바늘이 도는 방향으로 30도만큼 돌아간 것을 볼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 277, "source": "윷가락그림을 선택하고 복사, 붙이기하는 방법으로 4개의 윷가락을 만든다.", "output": "윷가락 그림을 선택하고 복사, 붙여넣기하는 방법으로 4개의 윷가락을 만든다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 278, "source": "선도구나 연필도구를 리용하여 후도 및 두후도표시를 한다.", "output": "선도구나 연필도구를 이용하여 후도 및 두후도 표시를 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 279, "source": "윷가락을 완성한 다음 그것들을 선택도구로 모두 선택하고 파일로 복사지령을 실행시켜 윷가락이라는 파일로 보관한다.", "output": "윷가락을 완성한 다음 그것들을 선택 도구로 모두 선택하고 파일로 복사 명령을 실행시켜 윷가락이라는 파일로 보관한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 280, "source": "윷가락그림을 잘못 그린것을 고쳐야 하는 경우에 만일 그림이 작아서 잘 알리지 않으면 고칠 부분을 선택한 다음 확대경단추를 찰칵하거나 보기차림표의 확대, 축소지령을 실행하든가 그림과 같이 확대축소에서 적당한 크기를 선택하여 윷가락그림의 크기를 조절할수 있다.", "output": "윷가락 그림을 잘못 그린 것을 고쳐야 하는 경우에 만일 그림이 작아서 잘 알리지 않으면 고칠 부분을 선택한 다음 확대경 단추를 클릭하거나 보기 차림표의 확대, 축소 명령을 실행하든가 그림과 같이 확대 축소에서 적당한 크기를 선택하여 윷가락 그림의 크기를 조절할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 281, "source": "이때 그림자체의 크기가 변하는것이 아니라 콤퓨터 화면에서 확대되여 보일뿐이다.", "output": "이때 그림 자체의 크기가 변하는 것이 아니라 컴퓨터 화면에서 확대되어 보일 뿐이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 282, "source": "확대축소에서 100%를 선택하면 확대되였던 그림은 다시 자기 크기로 되돌아간다.", "output": "확대축소에서 100%를 선택하면 확대되었던 그림은 다시 자기 크기로 되돌아간다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 283, "source": "윷놀이판파일을 열고 여기에 윷가락들을 배치하기 위하여 편집차림 표의 파일로부터 꺼내기지령을 실행시켜 파일로부터 꺼내기 대화칸을 펼친다.", "output": "윷놀이판 파일을 열고 여기에 윷가락들을 배치하기 위하여 편집 메뉴의 파일에서 꺼내기 명령을 실행시켜 파일에서 꺼내기 대화 상자를 펼친다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 284, "source": "파일로부터 꺼내기대화칸의 위치칸에서 윷가락이라는 파일을 선택하고 열기단추를 찰칵한다.", "output": "파일로부터 꺼내기 대화창의 위치칸에서 윷가락이라는 파일을 선택하고 열기 단추를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 285, "source": "윷가락들을 끌기하여 필요한 곳에 이동시킨다.", "output": "윷가락들을 끌어서 필요한 곳에 이동시킨다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 286, "source": "펼쳐진 그림판우에 민속놀이 – 윷놀이라는 글을 다음과 같이 새긴다.", "output": "펼쳐진 그림판 위에 민속놀이 – 윷놀이라는 글을 다음과 같이 새긴다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 287, "source": "본문도구를 선택하면 서체도구띠가 나타난다.", "output": "본문 도구를 선택하면 서체 도구 띠가 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 288, "source": "서체목록에서 붓글을 선택하고 서체크기를 36으로 설정한다.", "output": "서체 목록에서 붓글을 선택하고 서체 크기를 36으로 설정한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 289, "source": "그리고 색칸에서 그리기색을 붉은색으로 설정한 다음 그림판에 글자를 입력한다.", "output": "그리고 색칸에서 그리기색을 붉은색으로 설정한 다음 그림판에 글자를 입력한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 290, "source": "완성된 그림을 윷놀이기재라는 이름의 파일로 보관한다.", "output": "완성된 그림을 윷놀이 기재라는 이름의 파일로 보관한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 291, "source": "경사도지령을 실행시켜보고 회전지령과의 차이점을 말하여라.", "output": "경사도 명령을 실행시켜 보고 회전 명령과의 차이점을 말하여라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 292, "source": "윷놀이기재라는 파일을 꺼내여 그것을 2배, 4배, 임의의 배수로 확대하여보아라.", "output": "윷놀이 기재라는 파일을 꺼내어 그것을 2배, 4배, 임의의 배수로 확대하여 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 293, "source": "윷말, 윷가락들을 다른 방법으로 그려보아라.", "output": "윷말, 윷가락들을 다른 방법으로 그려 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 294, "source": "해바라기를 그리고 해바라기라는 이름의 그림파일로 보관하여라.", "output": "해바라기를 그리고 해바라기라는 이름의 그림 파일로 보관하여라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 295, "source": "학교청사를 구도에 맞게 잘 그린다.", "output": "학교 청사를 구도에 맞게 잘 그린다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 296, "source": "그림판이 작으면 보기차림표의 축소지령을 실행하든가 확대축소에서 적당한 크기를 선택한 다음 청사를 그린다.", "output": "그림판이 작으면 보기메뉴의 축소명령을 실행하든가 확대축소에서 적당한 크기를 선택한 다음 청사진을 그린다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 297, "source": "창문이나 철봉 등과 같이 같은 모양을 가진것들은 새 그림판에서 하나를 정확히 잘 그려서 파일로 보관한 다음 그것을 기본그림판에 해당한 수만큼 복사하고 적당한 자리에 배치하여 완성할수 있다.", "output": "창문이나 철봉 등과 같이 같은 모양을 가진 것들은 새 그림판에서 하나를 정확히 잘 그려서 파일로 보관한 다음 그것을 기본 그림판에 해당한 수만큼 복사하고 적당한 자리에 배치하여 완성할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 298, "source": "교정의 나무도 새 그림판에서 멋있게 그려서 파일로 보관하여 리용하는것이 좋다.", "output": "교정의 나무도 새 그림판에서 멋있게 그려서 파일로 보관하여 이용하는 것이 좋다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 299, "source": "꽃밭의 꽃들도 아래 그림과 같이 하나씩 잘 그려서 꽃밭을 완성한다.", "output": "꽃밭의 꽃들도 아래 그림과 같이 하나씩 잘 그려서 꽃밭을 완성한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 300, "source": "꽃밭의 경계석도 그려넣는다.", "output": "꽃밭의 경계석도 그려 넣는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 301, "source": "자기 학교의 특색을 잘 살려서 우리 학교를 완성하여 파일로 보관한다.", "output": "자기 학교의 특색을 잘 살려서 우리 학교를 완성하여 파일로 보관한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 302, "source": "나는 해방된 조선의 청년이다.", "output": "나는 해방된 조선의 청년이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 303, "source": "생명도 귀중하다 찬란한 래일의 희망도 귀중하다.", "output": "생명도 귀중하다 찬란한 내일의 희망도 귀중하다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 304, "source": "그러나 나의 생명, 나의 희망, 나의 행복 그것은 조국의 운명보다 귀중치 않다.", "output": "그러나 나의 생명, 나의 희망, 나의 행복 그것은 조국의 운명보다 귀중하지 않다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 305, "source": "하나밖에 없는 조국을 위하여 둘도 없는 목숨이지만 나의 청춘을 바치는것처럼 그렇게 고귀한 생명, 아름다운 희망, 위대한 행복이 또 어디 있으랴!", "output": "하나밖에 없는 조국을 위하여 둘도 없는 목숨이지만 나의 청춘을 바치는 것처럼 그렇게 고귀한 생명, 아름다운 희망, 위대한 행복이 또 어디 있으랴!", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 306, "source": "문서학교를 기동하려면 어떻게 해야 하는가?", "output": "문서학교를 기동하려면 어떻게 해야 하는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 307, "source": "리수복영웅의 시를 입력하자면 문서편집프로그람인 글을 기동하여야 한다.", "output": "이수복영웅의 시를 입력하자면 문서편집프로그램인 글을 기동하여야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 308, "source": "시작차림표에서 응용프로그람을 찰칵하여 나타나는 부분차림표에서 종합 사무처리를 찰칵하고 다시 나타나는 부분차림표에서 글을 찰칵하여 실행시킨다.", "output": "시작메뉴에서 응용프로그램을 클릭하여 나타나는 하위메뉴에서 종합 사무처리를 클릭하고 다시 나타나는 하위메뉴에서 글을 클릭하여 실행시킨다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 309, "source": "즉 탁상면에 글 그림기호가 있는 경우 이 그림기호를 두번찰칵해도 기동한다.", "output": "즉 바탕화면에 글 그림 기호가 있는 경우 이 그림 기호를 두 번 클릭해도 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 310, "source": "글은 통합사무처리프로그람 우리의 기본프로그람이며 여러가지 문서들을 작성하고 편집할수 있는 프로그람으로서 이것을 리용하면 간단한 문서를 작성하는것으로부터 그림자료와 도표 등을 삽입한 보다 복잡한 문서를 비롯하여 다양한 형태의 문서를 쉽게 만들어낼수 있다.", "output": "글은 통합사무처리프로그램 우리의 기본프로그램이며 여러 가지 문서들을 작성하고 편집할 수 있는 프로그램으로서 이것을 이용하면 간단한 문서를 작성하는 것으로부터 그림자료와 도표 등을 삽입한 보다 복잡한 문서를 비롯하여 다양한 형태의 문서를 쉽게 만들어 낼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 311, "source": "글의 창문구성은 아래의 그림과 같다.", "output": "글의 창문 구성은 아래의 그림과 같다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 312, "source": "제목띠에는 현재 작업하고있는 파일이름, 프로그람이름, 창문의 크기를 조절하는 3개의 창문조종단추가 있다.", "output": "제목 줄에는 현재 작업하고 있는 파일 이름, 프로그램 이름, 창의 크기를 조절하는 3개의 창 조절 단추가 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 313, "source": "차림표띠에는 글에서 작업할 때 리용하는 지령들을 론리적인 묶음으로 구분하여 차림표형식으로 표시해주는 차림표이름들이 있다.", "output": "메뉴 바에는 글에서 작업할 때 이용하는 명령들을 논리적인 묶음으로 구분하여 메뉴 형식으로 표시해 주는 메뉴 이름들이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 314, "source": "실례로 파일차림표에는 새로운 문서파일의 열기와 보관과 같은 파일조작지령들이 있으며 편집차림표에는 문서편집에 리용되는 자르기, 복사, 붙이기 등의 지령들이 있다.", "output": "실례로 파일메뉴에는 새로운 문서파일의 열기와 저장과 같은 파일조작명령들이 있으며 편집메뉴에는 문서편집에 이용되는 자르기, 복사, 붙이기 등의 명령들이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 315, "source": "표준도구띠에는 차림표에 포함되여있는 지령들가운데서 자주 리용되는 지령들을 표시하는 그림기호들이 놓인다.", "output": "표준 도구 띠에는 메뉴에 포함되어 있는 명령들 가운데서 자주 이용되는 명령들을 표시하는 그림 기호들이 놓인다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 316, "source": "서식지정도구띠에는 입력하거나 입력된 본문의 서체, 서체크기, 글자색갈, 행에서의 위치 등과 같은 서식을 지정해주는 지령들을 표시하는 그림기호들이 놓인다.", "output": "서식지정도구띠에는 입력하거나 입력된 본문의 서체, 서체 크기, 글자 색깔, 행에서의 위치 등과 같은 서식을 지정해 주는 명령들을 표시하는 그림 기호들이 놓인다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 317, "source": "문서편집구역은 본문을 입력하는 부분이다.", "output": "문서 편집 구역은 본문을 입력하는 부분이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 318, "source": "문서편집구역의 왼쪽과 웃쪽에 눈금자가 있다.", "output": "문서편집구역의 왼쪽과 위쪽에 눈금자가 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 319, "source": "상태띠에는 페지번호, 삽입인가, 덧쓰기상태인가 등과 같은 문서에 관한 정보들이 현시된다.", "output": "상태띠에는 페이지 번호, 삽입인가, 덮어쓰기 상태인가 등과 같은 문서에 관한 정보들이 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 320, "source": "국규표준으로 우리 글을 입력할 때 건반에서 우리 글 자모의 배치는 어떻게 되겠는가?", "output": "국가규격표준으로 한글을 입력할 때 자판에서 한글 자모의 배치는 어떻게 되겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 321, "source": "문서는 후에 펼쳐볼수 있도록 보관하는것이 좋다.", "output": "문서는 후에 펼쳐볼 수 있도록 보관하는 것이 좋다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 322, "source": "입력한 리수복영웅의 시를 보관하기로 하자.", "output": "입력한 이수복영웅의 시를 보관하기로 하자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 323, "source": "그러면 그 이름으로 파일이 보관된다.", "output": "그러면 그 이름으로 파일이 보관된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 324, "source": "이미 작성한 문서를 수정하거나 보충하자면 그 문서를 열어야 한다.", "output": "이미 작성한 문서를 수정하거나 보충하려면 그 문서를 열어야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 325, "source": "앞에서 입력한 문서파일 영웅의 시를 열어보자.", "output": "앞에서 입력한 문서 파일 영웅의 시를 열어 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 326, "source": "그러면 열려는 문서가 펼쳐진다.", "output": "그러면 열려는 문서가 펼쳐진다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 327, "source": "시 용서하시라를 입력하고 자기 이름으로 보관하여라.", "output": "시 용서하시라를 입력하고 자기 이름으로 보관하여라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 328, "source": "용서하시라 어머니시여.", "output": "용서하시라 어머니시여.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 329, "source": "무명천으로 통바지 해주었다고 투정질하며 어머니의 속을 태우던 이 아들을 용서하시라.", "output": "무명천으로 통바지 해 주었다고 투정질하며 어머니의 속을 태우던 이 아들을 용서하시라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 330, "source": "용서하시라 선생님이시여.", "output": "용서하시라 선생님이시여.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 331, "source": "화학숙제도 제대로 안해오고 대수공식도 외우지 않아 선생님을 애먹이던 이 제자를 선생님이시여 용서하시라.", "output": "화학 숙제도 제대로 안 해 오고 대수 공식도 외우지 않아 선생님을 애먹이던 이 제자를 선생님이시여 용서하시라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 332, "source": "그러나 용서치 마시라 조국이여.", "output": "그러나 용서치 마시라 조국이여.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 333, "source": "진격의 길에서 내 주저하며 순간이나마 생명의 귀중함을 생각한다면 하여 나의 가슴을 겨눈 적의 탄알이 전우의 가슴을 뚫게 된다면 절대로 용서치 마시라.", "output": "진격의 길에서 내 주저하며 순간이나마 생명의 귀중함을 생각한다면 하여 나의 가슴을 겨눈 적의 탄알이 전우의 가슴을 뚫게 된다면 절대로 용서하지 마시라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 334, "source": "허나 나는 그대의 아들.", "output": "하나 나는 그대의 아들.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 335, "source": "내 혈전장에서 용맹하려니 잊지 마시라.", "output": "내 혈전장에서 용맹하려니 잊지 마시라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 336, "source": "내 최후의 돌격전에서 기발들고 나가다 쓰러져 영영 다시 일어나지 못한다해도 조국이여 부디 나를 잊지 마시라 그리고 용서하시라.", "output": "내 최후의 돌격전에서 깃발 들고 나가다 쓰러져 영영 다시 일어나지 못한다 해도 조국이여 부디 나를 잊지 마시라 그리고 용서하시라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 337, "source": "공화국영웅들이 남긴 말들을 편집하고 영웅의 이름으로 보관하여라.", "output": "공화국영웅들이 남긴 말들을 편집하고 영웅의 이름으로 보관하여라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 338, "source": "나의 팔다리는 부서졌다.", "output": "나의 팔다리는 부서졌다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 339, "source": "그러나 네놈들에 대한 복수심은 오히려 천배나 더 강하여졌다.", "output": "그러나 네놈들에 대한 복수심은 오히려 천 배나 더 강하여졌다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 340, "source": "조선로동당원의 꺾을수 없는 투지와 위대한 수령님과 당을 위하여 굳게 다져진 불굴의 투지를 보여주리라.", "output": "조선노동당원의 꺾을 수 없는 투지와 위대한 수령님과 당을 위하여 굳게 다져진 불굴의 투지를 보여주리라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 341, "source": "동무들! 조국의 고지는 나의 고지다!", "output": "동무들! 조국의 고지는 나의 고지다!", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 342, "source": "조국의 고지, 나의 고지를 끝까지 사수하자!", "output": "조국의 고지, 나의 고지를 끝까지 사수하자!", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 343, "source": "문서편집프로그람 글에서는 영어로 된 문서도 입력할수 있다.", "output": "문서편집 프로그램 글에서는 영어로 된 문서도 입력할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 344, "source": "이제 다음과 같은 영어문서를 입력해보기로 하자.", "output": "이제 다음과 같은 영어문서를 입력해보기로 하자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 345, "source": "글에서 영어로 된 문서를 입력하려면 어떻게 해야 하는가?", "output": "한글에서 영어로 된 문서를 입력하려면 어떻게 해야 하는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 346, "source": "영어로 된 문서를 편집하려면 하나조작판에서 가를 찰칵하여 A로 바꾸어야 한다.", "output": "영어로 된 문서를 편집하려면 작업 표시줄에서 '가'를 클릭하여 'A'로 바꾸어야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 347, "source": "이때부터 건을 누르면 그 건에 해당한 영어문자가 문서편집구역의 유표위치에 입력된다.", "output": "이때부터 키를 누르면 그 키에 해당한 영어문자가 문서편집구역의 커서위치에 입력된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 348, "source": "건반에서 영어문자의 배치는 다음과 같다.", "output": "자판에서 영어 문자의 배치는 다음과 같다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 349, "source": "문서편집프로그람 글을 리용하면 여러가지 복잡한 수학식도 쉽게 작성할수 있다.", "output": "문서편집프로그램 글을 이용하면 여러 가지 복잡한 수학식도 쉽게 작성할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 350, "source": "글에서 수식을 입력하려면 어떻게 해야 하는가?", "output": "글에서 수식을 입력하려면 어떻게 해야 하는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 351, "source": "이때 유표위치에는 수식입력칸이 생겨나며 문서작업구역아래에는 수식편집구역이 나타난다.", "output": "이때 커서 위치에는 수식 입력칸이 생겨나며 문서 작업 구역 아래에는 수식 편집 구역이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 352, "source": "수식편집구역에도 유표가 나타난다.", "output": "수식편집구역에도 유표가 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 353, "source": "봄빛이 짙어가는 지난 5월, 우리는 영광의 땅 포평을 찾아갔습니다.", "output": "봄빛이 짙어 가는 지난 5월, 우리는 영광의 땅 포평을 찾아갔습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 354, "source": "머루가 많다고 포평이라 불러온 이곳의 자연은 어디서나 흔히 볼수 있는 산과 강이지만 조선혁명의 새 아침이 밝아온 력사의 땅을 견학한다는 감격과 기쁨으로 하여 우리의 가슴은 한없이 부풀어올랐습니다.", "output": "머루가 많다고 포평이라 불러온 이곳의 자연은 어디서나 흔히 볼 수 있는 산과 강이지만 조선혁명의 새 아침이 밝아온 역사의 땅을 견학한다는 감격과 기쁨으로 하여 우리의 가슴은 한없이 부풀어 올랐습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 355, "source": "우리는 대오앞에 붉은기를 날리며 김성주학생소년궁전과 김형직인민병원, 학교와 살림 집들로 즐비한 포평거리를 지나 포평나루터로 향하였습니다.", "output": "우리는 대오 앞에 붉은기를 날리며 김성주학생소년궁전과 김형직인민병원, 학교와 살림집들로 즐비한 포평거리를 지나 포평나루터로 향하였습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 356, "source": "포평거리를 지나는 우리의 마음은 나루터로 나루터로 달리고있었습니다.", "output": "포평거리를 지나는 우리의 마음은 나루터로 나루터로 달리고 있었습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 357, "source": "포평나루터다!", "output": "포평나루터다!", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 358, "source": "누군가가 소리치자 우리는 달려갔습니다.", "output": "누군가가 소리치자 우리는 달려갔습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 359, "source": "포평나루터는 바다오거우가 마주 바라보이는 압록강기슭에 자리잡고있었습니다.", "output": "포평나루터는 바다오거우가 마주 바라보이는 압록강 기슭에 자리 잡고 있었습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 360, "source": "우리모두 옷깃을 여미고 압록강 푸른 물결을 바라보며 서있느라니 하늬바람에 두루마기자락을 날리시며 나루터에 서계시던 경애하는 대원수님의 숭고한 영상이 우렷이 안겨왔습니다.", "output": "우리 모두 옷깃을 여미고 압록강 푸른 물결을 바라보며 서 있노라니 하늬바람에 두루마기 자락을 날리시며 나루터에 서 계시던 경애하는 대원수님의 숭고한 영상이 또렷이 안겨 왔습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 361, "source": "경애하는 대원수님께서는 주체14년 2월 3일 저녁 조국산천을 떠나시는 끝없는 설음과 비분을 안으시고 압록강을 건느시였던것입니다.", "output": "경애하는 대원수님께서는 주체14년 2월 3일 저녁 조국산천을 떠나시는 끝없는 설움과 비분을 안으시고 압록강을 건너시었던 것입니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 362, "source": "조선아, 조선아, 나는 너를 떠난다.", "output": "조선아, 조선아, 나는 너를 떠난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 363, "source": "너를 떨어져서는 한시도 살수 없는 몸이지만 너를 찾으려고 압록강을 건는다.", "output": "너를 떨어져서는 한시도 살 수 없는 몸이지만 너를 찾으려고 압록강을 건넌다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 364, "source": "압록강만 건느면 남의 나라 땅이다.", "output": "압록강만 건너면 남의 나라 땅이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 365, "source": "그러나 남의 땅에 간들 내 너를 잊을소냐.", "output": "그러나 남의 땅에 간들 내 너를 잊을소냐.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 366, "source": "조선아, 나를 기다려다오.", "output": "조선아, 나를 기다려다오.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 367, "source": "조선을 독립하지 않으면 다시 돌아오지 않으시려는 불타는 그 맹세!", "output": "조선을 독립하지 않으면 다시 돌아오지 않으시려는 불타는 그 맹세!", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 368, "source": "우리의 가슴가슴에는 출렁이는 물결마냥 경애하는 대원수님의 맹세의 구절구절이 선히 안겨왔습니다.", "output": "우리의 가슴가슴에는 출렁이는 물결마냥 경애하는 대원수님의 맹세의 구절구절이 선히 안겨 왔습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 369, "source": "우리는 강사선생님을 따라 떨어지지 않는 발길을 돌려 포평례배당으로 향하였습니다.", "output": "우리는 강사선생님을 따라 떨어지지 않는 발길을 돌려 포평예배당으로 향하였습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 370, "source": "나루터에서 아래쪽으로 떨어져 자리잡은 포평례배당, 돌기와를 이고 앉은 이 단층집은 경애하는 대원수님께서 종교에 대한 옳은 인식을 가지도록 동무들을 일깨워주시고 조선사람으로서 어떻게 살아야 하는가를 가르쳐주신 감동적인 이야기가 깃들어있는 곳입니다.", "output": "나루터에서 아래쪽으로 떨어져 자리잡은 포평예배당, 돌기와를 이고 앉은 이 단층집은 경애하는 대원수님께서 종교에 대한 올바른 인식을 가지도록 동무들을 일깨워주시고 조선사람으로서 어떻게 살아야 하는가를 가르쳐주신 감동적인 이야기가 깃들어 있는 곳입니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 371, "source": "포평례배당은 또한 불요불굴의 혁명투사이신 김형직선생님께서 바다오거우에서 자주 건너오시여 나라안의 혁명조직들의 사업을 지도하신 유서깊은 곳입니다.", "output": "포평예배당은 또한 불요불굴의 혁명투사이신 김형직 선생님께서 바다오거우에서 자주 건너오시어 나라 안의 혁명 조직들의 사업을 지도하신 유서 깊은 곳입니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 372, "source": "여기서 수많은 혁명가들이 선생님의 뜻을 안고 서울로, 부산으로, 나라의 방방곡곡에로 떠나갔던것입니다.", "output": "여기서 수많은 혁명가들이 선생님의 뜻을 안고 서울로, 부산으로, 나라의 방방곡곡으로 떠나갔던 것입니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 373, "source": "우리는 포평례배당의 오른쪽에 나란히 자리잡은 ᄂ자모양의 단층집으로 걸음을 옮겼습니다.", "output": "우리는 포평예배당의 오른쪽에 나란히 자리잡은 ㄴ자모양의 단층집으로 걸음을 옮겼습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 374, "source": "이 집이 바로 강반석어머님께서 바다오거우에서 자주 건너오시여 야학을 지도하시며 녀성들을 반일애국사상으로 교양하신 유서깊은 함경도집입니다.", "output": "이 집이 바로 강반석어머님께서 바다오거우에서 자주 건너오시어 야학을 지도하시며 여성들을 반일애국사상으로 교양하신 유서 깊은 함경도집입니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 375, "source": "숭엄한 마음을 안고 이 집을 바라보느라니 우리 말, 우리 글을 가르치시며 억눌리고 짓밟힌 이 나라 녀성들의 어두운 눈을 틔워주신 강반석어머님에 대한 존경과 흠모의 정이 가슴뜨겁게 넘쳐났습니다.", "output": "숭엄한 마음을 안고 이 집을 바라보느라니 우리 말, 우리 글을 가르치시며 억눌리고 짓밟힌 이 나라 여성들의 어두운 눈을 틔워 주신 강반석 어머님에 대한 존경과 흠모의 정이 가슴 뜨겁게 넘쳐났습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 376, "source": "이어 우리는 씨름터와 국수집, 헌병보조원집 등을 차례로 돌아보고 우편물위탁소로 향하였습니다.", "output": "이어 우리는 씨름터와 국숫집, 헌병보조원집 등을 차례로 돌아보고 우편물위탁소로 향하였습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 377, "source": "이 집은 그때 포평우편물위탁소이면서 가게방으로 쓰이던 김로인의 집이였습니다.", "output": "이 집은 그때 포평우체국이면서 가게방으로 쓰이던 김노인의 집이었습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 378, "source": "김형직선생님께서는 나라안의 혁명조직을 지도하시기 위하여 이 위탁소를 비밀련락장소로 쓰시였습니다.", "output": "김형직선생님께서는 나라 안의 혁명 조직을 지도하시기 위하여 이 위탁소를 비밀 연락 장소로 쓰시었습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 379, "source": "경애하는 대원수님께서는 어리신 나이에 바다오거우에서 이 집으로 자주 오시여 아버님께서 주신 비밀편지를 부치시였고 아버님께로 오는 편지들을 찾아가군 하시였습니다.", "output": "경애하는 원수님께서는 어리신 나이에 바다오거우에서 이 집으로 자주 오셔서 아버님께서 주신 비밀편지를 부치셨고 아버님께로 오는 편지들을 찾아가곤 하셨습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 380, "source": "우리는 강사선생님의 이야기를 들으면서 경애하는 대원수님께서 걸으신 자욱자욱을 더듬으며 한없이 숭엄한 감정에 휩싸이였습니다.", "output": "우리는 강사선생님의 이야기를 들으면서 경애하는 대원수님께서 걸으신 발자국마다 더듬으며 한없이 숭엄한 감정에 휩싸였습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 381, "source": "우리는 경애하는 대원수님에 대한 다함없는 존경과 흠모의 정을 가슴에 안고 압강려관 앞에서 발길을 멈추었습니다.", "output": "우리는 경애하는 대원수님에 대한 다함없는 존경과 흠모의 정을 가슴에 안고 압강여관 앞에서 발길을 멈추었습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 382, "source": "압강려관은 경애하는 대원수님의 혁명투쟁을 적극 도와 싸우신 리보익할머님의 억센 기상과 강의한 의지를 말해주듯 오늘도 그때의 모습을 그대로 간직하고 서있었습니다.", "output": "압강여관은 경애하는 대원수님의 혁명투쟁을 적극 도와 싸우신 이보익할머님의 억센 기상과 강의한 의지를 말해주듯 오늘도 그때의 모습을 그대로 간직하고 서 있었습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 383, "source": "포평에는 또한 경찰관주재소, 덕판밑집, 샘물터집자리, 그물터, 포평회의장소, 룡바위집 등 혁명사적들이 정가롭게 자리잡고있어 김형직선생님의 불멸의 혁명업적을 감회깊이 돌이켜보게 하였습니다.", "output": "포평에는 또한 경찰관주재소, 덕판밑집, 샘물터집자리, 그물터, 포평회의장소, 용바위집 등 혁명사적들이 정갈하게 자리 잡고 있어 김형직 선생님의 불멸의 혁명업적을 감회 깊이 돌이켜 보게 하였습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 384, "source": "이렇듯 포평은 불요불굴의 혁명투사 김형직선생님의 지원의 높은 뜻이 깃든 곳이며 기어이 조국을 광복하리라는 경애하는 대원수님의 불타는 맹세가 어리여 빛나는 땅입니다.", "output": "이렇듯 포평은 불요불굴의 혁명투사 김형직 선생님의 지원의 높은 뜻이 깃든 곳이며 기어이 조국을 광복하리라는 경애하는 대원수님의 불타는 맹세가 어리어 빛나는 땅입니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 385, "source": "영광의 그날을 못 잊어서인가 포평땅에 노을이 비껴옵니다.", "output": "영광의 그날을 못 잊어서인가 포평땅에 노을이 비껴옵니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 386, "source": "붉게 타는 노을인양 우리의 가슴은 위대한 령도자 김정일장군님의 유훈을 높이 받들어 경애하는 김정은선생님께 끝없이 충실할 굳은 결의로 불타올랐습니다.", "output": "붉게 타는 노을인 양 우리의 가슴은 위대한 영도자 김정일장군님의 유훈을 높이 받들어 경애하는 김정은선생님께 끝없이 충실할 굳은 결의로 불타올랐습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 387, "source": "길이 빛나라, 영광의 땅 포평이여!", "output": "길이 빛나라, 영광의 땅 포평이여!", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 388, "source": "노을비낀 압록강도 포평을 떠나는 우리의 이 마음 담아싣고 물결쳐 흘렀습니다.", "output": "노을 비낀 압록강도 포평을 떠나는 우리의 이 마음 담아 싣고 물결쳐 흘렀습니다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 389, "source": "매개 손가락은 그림과 같이 건들을 담당한다.", "output": "각 손가락은 그림과 같이 건반들을 담당한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 390, "source": "콤퓨터선전물제작프로그람 선전물을 리용하여 콤퓨터선전물 생일축하장을 다음과 같이 만들어보기로 한다.", "output": "컴퓨터선전물제작프로그램 선전물을 이용하여 컴퓨터선전물 생일축하장을 다음과 같이 만들어보기로 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 391, "source": "콤퓨터선전물제작프로그람인 선전물을 기동하려면 어떻게 해야 하는가?", "output": "컴퓨터선전물제작프로그램인 선전물을 기동하려면 어떻게 해야 하는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 392, "source": "콤퓨터선전물 생일축하장을 만들자면 선전물제작프로그람인 선전물을 기동하여야 한다.", "output": "컴퓨터선전물 생일축하장을 만들려면 선전물제작프로그램인 선전물을 기동해야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 393, "source": "시작차림표에서 응용프로그람을 찰칵하여 나타나는 부분차림표에서 종합사무처리를 찰칵하고 다시 나타나는 부분차림표에서 선전물을 찰칵하여 실행시킨다.", "output": "시작메뉴에서 응용프로그램을 클릭하여 나타나는 하위메뉴에서 종합사무처리를 클릭하고 다시 나타나는 하위메뉴에서 선전물을 클릭하여 실행시킨다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 394, "source": "즉 그러면 다음과 같은 연시조수대화칸이 나타난다.", "output": "즉 그러면 다음과 같은 연시조수대화칸이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 395, "source": "여기서 또 다음단추를 찰칵하여 다음단계로 넘어간다.", "output": "여기서 또 다음 버튼을 클릭하여 다음 단계로 넘어간다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 396, "source": "여기서 만들기단추를 찰칵하면 선전물 창문이 기동한다.", "output": "여기서 만들기 버튼을 클릭하면 홍보물 창이 실행된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 397, "source": "TV방송순서화면과 같이 음악이나 음성이 울리면서 글자들과 그림들이 아래에서 우로 올라오기도 하고 뱅글뱅글 돌면서 나오기도 하며 서서히 커지면서 나타나기도 하는것들은 다 콤퓨터로 만든 선전물들이다.", "output": "TV방송순서화면과 같이 음악이나 음성이 울리면서 글자들과 그림들이 아래에서 위로 올라오기도 하고 뱅글뱅글 돌면서 나오기도 하며 서서히 커지면서 나타나기도 하는 것들은 다 컴퓨터로 만든 선전물들이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 398, "source": "선전물은 통합사무처리프로그람 우리의 주요프로그람의 하나로서 이것을 리용하여 여러가지 흥미있고 보기 좋은 콤퓨터선전물을 만들수 있다.", "output": "선전물은 통합사무처리프로그램 우리의 주요프로그램의 하나로서 이것을 이용하여 여러 가지 흥미 있고 보기 좋은 컴퓨터선전물을 만들 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 399, "source": "연시조수라는것은 선전물의 장면들을 어떻게 보여주겠는가를 조작하는데 방조를 주는 프로그람적인 도구이다.", "output": "연시조수라는 것은 선전물의 장면들을 어떻게 보여 주겠는가를 조작하는 데 도움을 주는 프로그램적인 도구이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 400, "source": "선전물의 창문구성은 아래의 그림과 같다.", "output": "선전물의 창문 구성은 아래의 그림과 같다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 402, "source": "차림표띠에는 선전물에서 작업할 때 리용하는 지령들을 론리적인 묶음으로 구분하여 차림표형식으로 표시해주는 차림표이름들이 있다.", "output": "메뉴띠에는 선전물에서 작업할 때 이용하는 명령들을 논리적인 묶음으로 구분하여 메뉴 형식으로 표시해주는 메뉴 이름들이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 403, "source": "도구띠에는 차림표에 포함되여있는 지령들가운데서 자주 리용되는 지령들을 표시하는 그림기호들이 놓인다.", "output": "도구띠에는 차림표에 포함되어 있는 명령들 가운데서 자주 이용되는 명령들을 표시하는 그림기호들이 놓인다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 404, "source": "투영편칸에는 현재 작성된 투영편들이 현시된다.", "output": "슬라이드 칸에는 현재 작성된 슬라이드들이 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 405, "source": "투영편작성판은 선전물의 매 장면을 형성하는 투영편을 작성하는 부분이다.", "output": "투영편작성판은 선전물의 매 장면을 형성하는 투영편을 작성하는 부분이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 406, "source": "과제창칸에서 배치를 찰칵하면 투영편의 설계형식들이 제시되는데 그가운데서 마음에 드는것을 선택하여 투영편작성에 리용할수 있다.", "output": "과제창에서 배치를 클릭하면 프레젠테이션의 디자인 형식들이 제시되는데 그 가운데서 마음에 드는 것을 선택하여 프레젠테이션 작성에 이용할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 407, "source": "창문의 맨 아래에는 그리기도구띠와 상태띠가 있다.", "output": "창문의 맨 아래에는 그리기 도구 띠와 상태 띠가 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 408, "source": "그리기도구띠에는 투영편에 여러가지 그림을 그리는데 필요한 그림도구들을 표시하는 그림기호들이 놓인다.", "output": "그리기 도구 띠에는 투영 편에 여러 가지 그림을 그리는 데 필요한 그림 도구들을 표시하는 그림 기호들이 놓인다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 409, "source": "상태띠에는 투영편번호와 그의 크기, 마우스지시자의 위치 등과 같은 정보들이 현시된다.", "output": "상태 표시줄에는 투영 편 번호와 그 크기, 마우스 포인터의 위치 등과 같은 정보들이 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 410, "source": "콤퓨터에서 그림, 글자, 사진, 영상작품 등을 배치하여놓을수 있는 선전판을 투영편이라고 한다.", "output": "컴퓨터에서 그림, 글자, 사진, 영상작품 등을 배치하여 놓을 수 있는 선전판을 투영편이라고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 411, "source": "생일축하장을 만들려면 어떤 투영편을 선택해야 하겠는가?", "output": "생일축하장을 만들려면 어떤 슬라이드를 선택해야 하겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 412, "source": "투영편모양은 과제창칸의 배치를 찰칵하여 나타나는 투영편설계형식들을 보면서 그가운데서 마음에 드는 모양을 선택하여 설정할수 있다.", "output": "프로젝트 모양은 작업창 칸의 배치를 클릭하여 나타나는 프로젝트 설계 형식들을 보면서 그 가운데서 마음에 드는 모양을 선택하여 설정할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 413, "source": "매 투영편우에 마우스지시자를 가져가 면 그 투영편이 어떤 선전물을 만드는데 알맞는것인가를 표시해준다.", "output": "매 슬라이드 위에 마우스 포인터를 가져가 면 그 슬라이드가 어떤 프레젠테이션을 만드는 데 알맞은 것인지를 표시해 준다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 414, "source": "투영편모양을 제목투영편으로 설정한다.", "output": "슬라이드 모양을 제목 슬라이드로 설정한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 415, "source": "글자입력칸의 직4각형모양의 변들에 8개의 작은 풀색직4각형들이 나타나는데 이것들을 조종점이라고 한다.", "output": "글자입력칸의 직사각형모양의 변들에 8개의 작은 초록색직사각형들이 나타나는데 이것들을 조종점이라고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 416, "source": "조종점들을 끌기하여 글자입력칸의 크기를 조절할수 있다.", "output": "조종점들을 끌기하여 글자입력칸의 크기를 조절할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 417, "source": "마우스지시자를 조종점이 아닌 칸의 변두리에 가져가면 그림이동상태의 +모양으로 되는데 이때 마우스를 끌기하여 다른 자리로 옮길수 있다.", "output": "마우스 포인터를 조절점이 아닌 칸의 가장자리에 가져가면 그림 이동 상태의 +모양으로 되는데 이때 마우스를 드래그하여 다른 자리로 옮길 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 418, "source": "우의 그림과 같이 서체격식을 선택한 다음 확인단추를 찰칵한다.", "output": "위의 그림과 같이 서체 서식을 선택한 다음 확인 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 419, "source": "투영편에서 마우스지시자가 I모양으로 된 상태에서 찰칵하면 장식문자가 나타나는데 이 단어를 지우고 축하라고 입력한다.", "output": "투영편에서 마우스 커서가 I자 모양으로 된 상태에서 클릭하면 장식 문자가 나타나는데 이 단어를 지우고 축하라고 입력한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 420, "source": "이때 서체는 붓글, 크기는 28, 색갈은 연푸른색으로 설정한 다음 그우를 찰칵한다.", "output": "이때 서체는 붓글, 크기는 28, 색깔은 연푸른색으로 설정한 다음 그 위를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 421, "source": "그림에서와 같이 노란4각형을 끌기하여 모양을 마음에 들게 조절한다.", "output": "그림에서와 같이 노란사각형을 드래그하여 모양을 마음에 들게 조절한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 422, "source": "투영편에 배경으로 민들레꽃밭그림을 넣는다.", "output": "투영편에 배경으로 민들레꽃밭 그림을 넣는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 423, "source": "그러면 투영편에 그림을 끼워넣는 삽화삽입대화칸이 펼쳐진다.", "output": "그러면 투영편에 그림을 끼워 넣는 삽화 삽입 대화칸이 펼쳐진다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 424, "source": "그림이 들어있는 장소를 다음과 같이 찾아들어간다.", "output": "그림이 들어 있는 장소를 다음과 같이 찾아 들어간다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 425, "source": "그림이 투영편크기보다 크거나 작으면 그림을 선택한 다음 그림의 경계에 생긴 조종점들을 끌기하여 그림의 크기를 조절하면 된다.", "output": "그림이 슬라이드 크기보다 크거나 작으면 그림을 선택한 다음 그림의 경계에 생긴 조절점들을 드래그하여 그림의 크기를 조절하면 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 426, "source": "그림에 가리워서 글자들이 보이지 않으므로 그림을 오른쪽찰칵하여 지름차림표를 펼치고 다음의 지령을 실행한다.", "output": "그림에 가려서 글자들이 보이지 않으므로 그림을 오른쪽 클릭하여 바로가기 메뉴를 펼치고 다음의 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 427, "source": "그러면 설계하였던 생일축하장이 완성된다.", "output": "그러면 설계하였던 생일축하장이 완성된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 428, "source": "자기 마음에 들게 되였는가를 확인하여보자면 도구띠의 단추를 찰칵하여보아야 한다.", "output": "자기 마음에 들게 되었는지를 확인해 보자면 도구띠의 단추를 찰칵해 보아야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 429, "source": "이렇게 하는것을 투영편을 제시한다고 한다.", "output": "이렇게 하는 것을 투영편을 제시한다고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 430, "source": "우에서 만든 선전물을 콤퓨터에 보관하자.", "output": "위에서 만든 선전물을 컴퓨터에 보관하자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 431, "source": "파일이름칸에 파일이름을 생일축하라고 입력하고 보관단추를 찰칵한다.", "output": "파일 이름 칸에 파일 이름을 생일 축하라고 입력하고 저장 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 432, "source": "파일목록에서 해당한 파일을 찾아서 그것을 선택하거나 파일이름칸에 생일축하라고 입력하고 열기단추를 찰칵하면 보관되였던 생일축하파일이 현시된다.", "output": "파일 목록에서 해당한 파일을 찾아서 그것을 선택하거나 파일 이름 칸에 생일축하라고 입력하고 열기 단추를 클릭하면 보관되었던 생일축하 파일이 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 433, "source": "투영편에는 그림파일을 넣을수 있을뿐만아니라 배경색을 줄수도 있고 그리기도구를 리용하여 자체로 그림을 그려넣을수도 있다.", "output": "슬라이드에는 그림 파일을 넣을 수 있을 뿐만 아니라 배경색을 줄 수도 있고 그리기 도구를 이용하여 자체로 그림을 그려 넣을 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 434, "source": "투영편의 배경색은 글자의 색과 함께 선전물의 효과를 높여준다.", "output": "투영편의 배경색은 글자의 색과 함께 선전물의 효과를 높여 준다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 435, "source": "투영편작성판에서 제목칸이나 본문칸이 없는 곳에서 오른쪽찰칵하여 지름차림표를 펼치고 다음의 지령을 실행한다.", "output": "프로젝션 편집 작성 판에서 제목 칸이나 본문 칸이 없는 곳에서 오른쪽 클릭하여 바로가기 메뉴를 펼치고 다음의 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 436, "source": "이때 나타나는 페지설정대화칸에서 배경표쪽을 찰칵하고 채우기칸에서 마음에 드는 색을 선택한다.", "output": "이때 나타나는 페이지설정대화상자에서 배경탭을 클릭하고 채우기칸에서 마음에 드는 색을 선택한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 437, "source": "확인단추를 찰칵하면 선택한 배경을 표준으로 하겠는가를 물어보는 대화칸이 나타난다.", "output": "확인 버튼을 클릭하면 선택한 배경을 표준으로 하겠느냐고 물어보는 대화상자가 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 438, "source": "예 단추를 찰칵하면 선택된 배경색이 모든 투영편에 적용되고 아니 단추를 찰칵하면 현재 투영편 즉 선택된 투영편에만 적용된다.", "output": "예 단추를 클릭하면 선택된 배경색이 모든 슬라이드에 적용되고 아니 단추를 클릭하면 현재 슬라이드 즉 선택된 슬라이드에만 적용된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 439, "source": "이때 글자색과 배경색이 같지 않도록 주의하여야 한다.", "output": "이때 글자색과 배경색이 같지 않도록 주의해야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 440, "source": "새로운 선전물을 만들려면 파일 차림표에서 다음의 지령을 실행한다.", "output": "새로운 홍보물을 만들려면 파일 메뉴에서 다음의 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 441, "source": "도구띠의 새로 만들기도구를 찰칵하여 그림에서와 같이 실행하여 진행할수도 있다.", "output": "도구띠의 새로 만들기 도구를 찰칵하여 그림에서와 같이 실행하여 진행할 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 442, "source": "페지설정대화칸의 채우기칸의 오른쪽에 있는 검은 3각형을 찰칵하여 나타나는 목록에서 경사도의 기능을 알아보아라.", "output": "페이지 설정 대화 상자의 채우기 칸의 오른쪽에 있는 검은 삼각형을 클릭하여 나타나는 목록에서 그러데이션의 기능을 알아보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 443, "source": "생일축하장을 다른 형식으로 만들어보아라.", "output": "생일 축하장을 다른 형식으로 만들어 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 444, "source": "새해축하장이라는 제목의 선전물을 만들어보아라.", "output": "새해 축하장이라는 제목의 선전물을 만들어 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 445, "source": "우리 분단의 자랑을 내용으로 하는 선전물을 만들기로 하자.", "output": "우리 분단의 자랑을 내용으로 하는 선전물을 만들기로 하자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 446, "source": "분단의 자랑은 여러가지로 많기때문에 여러개의 투영편을 만들어야 한다.", "output": "분단의 자랑은 여러 가지로 많기 때문에 여러 개의 투영편을 만들어야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 447, "source": "제목투영편을 다음과 같은 모양으로 만들자.", "output": "제목투영편을 다음과 같은 모양으로 만들자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 448, "source": "제목투영편의 설계형식을 어떻게 하는것이 좋겠는가?", "output": "제목 투영편의 설계 형식을 어떻게 하는 것이 좋겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 449, "source": "투영편은 한개의 문장으로 되여있으므로 과제창칸에서 제목만이라는 투영편모양을 선택한다.", "output": "슬라이드는 한 개의 문장으로 되어 있으므로 작업창에서 제목만이라는 슬라이드 모양을 선택한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 450, "source": "제목칸을 찰칵하여 글자입력칸으로 만들고 거기에 분단의 자랑이라고 입력하고 붓글, 크기는 72, 색갈은 누런색으로 선택한다.", "output": "제목칸을 클릭하여 글자입력칸으로 만들고 거기에 분단의 자랑이라고 입력하고 붓글, 크기는 72, 색깔은 노란색으로 선택한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 451, "source": "그다음 글자입력칸을 끌기하여 가운데에 놓이게 한다.", "output": "그다음 글자입력칸을 드래그하여 가운데에 놓이게 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 452, "source": "페지설정대화칸에서 배경표쪽을 찰칵하고 채우기칸의 오른쪽에 있는 화살표식을 찰칵하여 나타나는 목록에서 경사도를 선택한다.", "output": "페이지설정대화칸에서 배경표쪽을 클릭하고 채우기칸의 오른쪽에 있는 화살표식을 클릭하여 나타나는 목록에서 경사도를 선택한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 453, "source": "경사도목록에서 선형을 선택하고 확인단추를 찰칵한다.", "output": "경사도 목록에서 선형을 선택하고 확인 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 454, "source": "배경색이 정확히 설정되였는가 확인하기 위하여 단추를 찰칵하여 투영편을 제시하여본다.", "output": "배경색이 정확히 설정되었는지 확인하기 위하여 버튼을 클릭하여 슬라이드를 제시하여 본다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 455, "source": "분단의 자랑이라는 글자들이 움직이게 만들수는 없겠는가?", "output": "분단의 자랑이라는 글자들이 움직이게 만들 수는 없겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 456, "source": "TV에서 보면 TV방영순서나 전기를 절약할데 대한 선전물 등에서는 글자나 그림들이 나타날 때 여러가지 모양으로 나타나고 또 없어질 때도 여러가지 모양을 하면서 없어진다.", "output": "TV에서 보면 TV 방영 순서나 전기를 절약할 데 대한 선전물 등에서는 글자나 그림들이 나타날 때 여러 가지 모양으로 나타나고 또 없어질 때도 여러 가지 모양을 하면서 없어진다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 457, "source": "분단의 자랑이라는 글자가 밑으로부터 우로 올라오면서 나타나게 하여보자.", "output": "분단의 자랑이라는 글자가 밑으로부터 위로 올라오면서 나타나게 하여 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 458, "source": "과제창칸에서 사용자정의동화를 찰칵한다.", "output": "작업 표시줄에서 사용자 정의 애니메이션을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 459, "source": "그러면 과제창칸은 그림과 같이 된다.", "output": "그러면 과제 창칸은 그림과 같이 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 460, "source": "글자입력칸을 찰칵하고 과제창칸에 사용자정의동화의 효과수정 목록에서 추가단추를 찰칵한다.", "output": "글자 입력 칸을 클릭하고 작업 창 칸에서 사용자 정의 애니메이션의 효과 수정 목록에서 추가 단추를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 461, "source": "이때 나타나는 대화칸에서 다음과 같이 조작한다.", "output": "이때 나타나는 대화칸에서 다음과 같이 조작한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 462, "source": "효과설정이 정확하게 되였는가를 보기 위하여 투영편을 제시해본다.", "output": "효과 설정이 정확하게 되었는지를 보기 위하여 투영편을 제시해 본다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 463, "source": "마우스를 찰칵하면 분단의 자랑이라는 글이 밑에서부터 우로 올라오면서 입장한다.", "output": "마우스를 찰칵하면 분단의 자랑이라는 글이 밑에서부터 위로 올라오면서 입장한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 464, "source": "글자들이 오른쪽으로부터 입장하게 하려면 사용자정의동화의 방향옆의 효과선택단추를 찰칵하여 나타나는 효과추가선택 대화칸에서 해당한 효과들을 설정한다.", "output": "글자들이 오른쪽으로부터 입장하게 하려면 사용자 정의 애니메이션의 방향 옆의 효과 선택 단추를 클릭하여 나타나는 효과 추가 선택 대화 상자에서 해당한 효과들을 설정한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 465, "source": "이렇게 하는것을 객체의 움직임효과를 설정한다고 한다.", "output": "이렇게 하는 것을 객체의 움직임 효과를 설정한다고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 466, "source": "객체라는것은 투영편과 투영편에 놓일수 있는 글, 그림과 같은것들을 가리키는 말이다.", "output": "객체라는 것은 투영편과 투영편에 놓일 수 있는 글, 그림과 같은 것들을 가리키는 말이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 467, "source": "객체에 움직임효과를 주면 그 객체들의 이름이 사용자정의동화칸에 나타난다.", "output": "개체에 움직임 효과를 주면 그 개체들의 이름이 사용자 정의 애니메이션 창에 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 468, "source": "이것들을 선택하고 효과를 제거하거나 변경할수 있다.", "output": "이것들을 선택하고 효과를 제거하거나 변경할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 469, "source": "분단의 자랑이라는 글자들이 움직이는 속도를 빠르게 할수 있겠는가?", "output": "분단의 자랑이라는 글자들이 움직이는 속도를 빠르게 할 수 있겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 470, "source": "입장속도를 설정하여보자.", "output": "입사 속도를 설정해 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 471, "source": "먼저 분단의 자랑을 선택한다.", "output": "먼저 분단의 자랑을 선택한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 472, "source": "사용자정의동화대화칸의 속도칸에서 오른쪽의 검은 3각형을 찰칵한다.", "output": "사용자정의 애니메이션 대화칸의 속도칸에서 오른쪽의 검은 삼각형을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 473, "source": "이때 나타나는 목록에서 매우 빠르게를 찰칵한다.", "output": "이때 나타나는 목록에서 매우 빠르게를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 474, "source": "사용자정의동화 대화칸에서의 강조 표쪽을 찰칵하여 나타나는 효과들은 문장이 입장하여 진행하는 동작들을 설정한다.", "output": "사용자 정의 애니메이션 대화 칸에서의 강조 표 쪽을 클릭하여 나타나는 효과들은 문장이 입장하여 진행하는 동작들을 설정한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 475, "source": "끝내기표쪽의 효과들은 객체가 사라질 때 어떤 모양으로 없어지게 하겠는가를 설정하며 이동경로표쪽의 효과들은 객체가 나타나서 어떤 모양으로 움직이겠는가를 설정한다.", "output": "끝내기 탭의 효과들은 객체가 사라질 때 어떤 모양으로 없어지게 하겠는가를 설정하며 이동 경로 탭의 효과들은 객체가 나타나서 어떤 모양으로 움직이겠는가를 설정한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 476, "source": "분단의 자랑》투영편은 투영편제시 단추를 찰칵한 다음 투영편우에서 또 마우스를 찰칵해야 입장한다.", "output": "분단의 자랑》 슬라이드는 슬라이드 제시 단추를 클릭한 다음 슬라이드 위에서 또 마우스를 클릭해야 입장한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 477, "source": "글이 자동적으로 나오게 하려면 사용자정의동화에서 시작칸에 있는 누를 때를 이전 효과와 함께로 설정하면 된다.", "output": "글이 자동적으로 나오게 하려면 사용자 지정 애니메이션에서 시작 칸에 있는 누를 때를 이전 효과와 함께로 설정하면 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 478, "source": "제목투영편의 이름을 분단의 자랑이라고 달아줄수 있겠는가?", "output": "제목투영편의 이름을 분단의 자랑이라고 달아 줄 수 있겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 479, "source": "투영편에 이름을 달아놓으면 아주 편리하다.", "output": "투영편에 이름을 달아 놓으면 아주 편리하다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 480, "source": "투영편의 이름을 분단의 자랑으로 바꾸어보자.", "output": "투영편의 이름을 분단의 자랑으로 바꾸어 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 481, "source": "투영편우에서 지름차림표를 펼치고 그림과 같이 실행한다.", "output": "프로젝터에서 풀다운 메뉴를 펼치고 그림과 같이 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 482, "source": "그러면 투영편이름바꾸기대화칸이 나타나는데 다음과 같이 조작한다.", "output": "그러면 프로젝트 이름 바꾸기 대화 상자가 나타나는데 다음과 같이 조작한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 483, "source": "그러면 투영편의 이름이 분단의 자랑으로 등록된다.", "output": "그러면 투영편의 이름이 분단의 자랑으로 등록된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 484, "source": "두번째 투영편을 다음과 같이 만들자.", "output": "두 번째 투영편을 다음과 같이 만들자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 485, "source": "투영편칸에서 오른쪽찰칵하여 나타나는 지름차림표에서 새 투영편를 선택하여 새 투영편을 펼친다.", "output": "슬라이드 창에서 오른쪽 클릭하여 나타나는 바로 가기 메뉴에서 새 슬라이드를 선택하여 새 슬라이드를 펼친다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 486, "source": "과제창칸에서 투영편의 형식을 제목, 본문, 삽화집으로 선택한다.", "output": "과제창에서 투영편의 형식을 제목, 본문, 삽화집으로 선택한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 487, "source": "제목칸과 본문칸에 해당한 내용을 입력한다.", "output": "제목란과 본문란에 해당하는 내용을 입력한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 488, "source": "도형추가칸에는 그림을 넣는다.", "output": "도형 추가 칸에는 그림을 넣는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 489, "source": "배경설정도 할수 있다.", "output": "배경 설정도 할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 490, "source": "제목글, 본문내용, 그림의 입장효과를 각각 설정한다.", "output": "제목글, 본문 내용, 그림의 입장 효과를 각각 설정한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 491, "source": "투영편을 제시해본다.", "output": "투영도를 제시해 본다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 492, "source": "우와 같이 두번째 투영편을 완성한다.", "output": "위와 같이 두 번째 투영편을 완성한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 493, "source": "투영편칸에서 첫 투영편을 선택하고 투영편제시단추를 찰칵하면 첫 투영편부터 제시된다.", "output": "슬라이드 칸에서 첫 슬라이드를 선택하고 슬라이드 쇼 단추를 클릭하면 첫 슬라이드부터 제시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 494, "source": "글자나 그림이 투영편에 여러 가지 모양으로 입장하는것과 마찬가지로 투영편들도 여러가지로 입장할수 있겠는가?", "output": "글자나 그림이 투영편에 여러 가지 모양으로 입장하는 것과 마찬가지로 투영편들도 여러 가지로 입장할 수 있겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 495, "source": "첫 투영편이 아래에서 우로 입장하도록 설정해보자.", "output": "첫 프로젝션 편이 아래에서 위로 입장하도록 설정해 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 496, "source": "첫 투영편을 찰칵하고 과제창칸의 투영편절환단추를 찰칵하고 오른쪽그림과 같이 조작한다.", "output": "첫 슬라이드를 클릭하고 작업창의 슬라이드 전환 단추를 클릭하고 오른쪽 그림과 같이 조작한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 497, "source": "화면절환목록에서 마우스를 찰칵할 때 항목을 설정하면 마우스를 찰칵할 때 투영편이 절환되지만 다음 시간 후 자동적으로를 설정하고 시간을 설정하여주면 그만큼 시간을 두었다가 투영편이 절환된다.", "output": "슬라이드 쇼 전환 목록에서 마우스를 클릭할 때 항목을 설정하면 마우스를 클릭할 때 슬라이드가 전환되지만 다음 시간 후 자동으로를 설정하고 시간을 설정해 주면 그만큼 시간을 두었다가 슬라이드가 전환된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 498, "source": "두번째 투영편의 절환효과를 어떤 효과로 설정하면 멋있게 되겠는지 설정하여 보아라.", "output": "두 번째 슬라이드의 전환 효과를 어떤 효과로 설정하면 멋있게 되겠는지 설정해 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 499, "source": "세번째 투영편을 다음과 같이 만들자.", "output": null, "status": "unusable"}
+{"textbook": "ComputerTextbook1", "line": 500, "source": "이 투영편의 절환효과를 설정하여보아라.", "output": "이 슬라이드의 전환 효과를 설정해 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 501, "source": "TV에서 나오는 선전물들을 보면 글자, 그림과 함께 노래소리도 나온다.", "output": "TV에서 나오는 선전물들을 보면 글자, 그림과 함께 노랫소리도 나온다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 502, "source": "우리 선전물에서도 노래가 울리게 하여보자.", "output": "우리 선전물에서도 노래가 울리게 하여 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 503, "source": "소리항목에서 다른 소리를 선택하여 열기 대화칸을 펼친다.", "output": "소리 항목에서 다른 소리를 선택하여 열기 대화 상자를 펼친다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 504, "source": "투영편우에 직접 그림을 그려넣을수도 있다.", "output": "투영편 위에 직접 그림을 그려 넣을 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 505, "source": "그리기도구띠에는 직선, 직4각형, 곡선, 3차원객체, 화살표, 별 등 여러가지 도형들을 그릴수 있는 도구들이 있다.", "output": "그리기 도구 띠에는 직선, 직사각형, 곡선, 3차원 객체, 화살표, 별 등 여러 가지 도형들을 그릴 수 있는 도구들이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 506, "source": "두번째 투영편을 펼친다.", "output": "두 번째 투영편을 펼친다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 507, "source": "블로크화살표를 선택하면 오른쪽 그림과 같은 목록이 나타난다.", "output": "블록 화살표를 선택하면 오른쪽 그림과 같은 목록이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 508, "source": "여기서 왼쪽화살표를 찰칵하고 투영편 작성판에서 그리려는 크기만큼 끌기하여 화살표를 그린다.", "output": "여기서 왼쪽 화살표를 클릭하고 프레젠테이션 작성판에서 그리려는 크기만큼 드래그하여 화살표를 그린다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 509, "source": "이 화살표를 찰칵하면 앞의 투영편이 연시되게 하자.", "output": "이 화살표를 클릭하면 앞의 슬라이드가 시연되게 하자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 510, "source": "이 화살표를 선택하고 오른쪽찰칵하여 지름차림표를 펼치고 호상작용지령을 실행한다.", "output": "이 화살표를 선택하고 오른쪽 클릭하여 바로가기 메뉴를 펼치고 상호작용 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 511, "source": "그러면 호상작용 대화칸이 나타나는데 이전 투영편으로 이동을 선택하고 확인단추를 찰칵한다.", "output": "그러면 상호작용 대화칸이 나타나는데 이전 슬라이드로 이동을 선택하고 확인 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 512, "source": "마찬가지로 오른쪽화살표를 그려넣고 호상작용대화칸에서 다음 투영 편으로 이동을 선택하고 확인단추를 찰칵한다.", "output": "마찬가지로 오른쪽 화살표를 그려 넣고 상호작용 대화 상자에서 다음 슬라이드로 이동을 선택하고 확인 단추를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 513, "source": "이렇게 세번째, 네번째 투영편들에 화살표를 만들어넣는다.", "output": "이렇게 세 번째, 네 번째 투영편들에 화살표를 만들어 넣는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 514, "source": "그러면 매 투영편에서 해당한 화살표를 찰칵하여 이전 또는 다음 투영편에로 넘어갈수 있다.", "output": "그러면 매 투영편에서 해당한 화살표를 찰칵하여 이전 또는 다음 투영편에로 넘어갈 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 515, "source": "선전물을 완성한 다음에는 투영편제시단추를 찰칵하여 투영편들이 자기가 설정해준대로 동작하는가 확인해본다.", "output": "선전물을 완성한 다음에는 슬라이드 제시 버튼을 클릭하여 슬라이드들이 자기가 설정해 준 대로 동작하는지 확인해 본다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 516, "source": "선전물을 완성한 다음 파일보관지령으로 파일로 보관하여야 한다.", "output": "선전물을 완성한 다음 파일저장명령으로 파일로 저장하여야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 517, "source": "사용자정의동화의 제거, 변경 기능을 알아보아라.", "output": "사용자 정의 동화의 제거, 변경 기능을 알아보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 518, "source": "그리기도구띠의 도구들을 리용하여 투영편우에 그림을 그려보아라.", "output": "그리기도구띠의 도구들을 이용하여 투영편우에 그림을 그려 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 519, "source": "화상편집기의 그리기도구들과 어떤 차이가 있는가?", "output": "이미지편집기의 그리기도구들과 어떤 차이가 있는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 520, "source": "분단의 자랑 선전물을 다른 형식으로 만들어보아라.", "output": "분단의 자랑 선전물을 다른 형식으로 만들어 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 521, "source": "학습을 잘할데 대한 선전물을 필요성, 과업, 모범적인 학생소개라는 주제의 3개의 투영편으로 작성하고 이 선전물의 매 투영편에 왼쪽화살표, 오른쪽화살표를 그려넣어 이전, 다음 투영편들이 제시되게 하여라.", "output": "학습을 잘할 데 대한 선전물을 필요성, 과업, 모범적인 학생 소개라는 주제의 3개의 슬라이드로 작성하고 이 선전물의 매 슬라이드에 왼쪽 화살표, 오른쪽 화살표를 그려 넣어 이전, 다음 슬라이드들이 제시되게 하여라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 522, "source": "콤퓨터에 있는 배경그림들과 여러가지 화상파일들을 가지고 우리 나라의 아름다움을 보여주는 멋진 선전물을 만들자.", "output": "컴퓨터에 있는 배경그림들과 여러 가지 화상 파일들을 가지고 우리나라의 아름다움을 보여 주는 멋진 선전물을 만들자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 523, "source": "콤퓨터에는 다음과 같은 화상파일들이 있다.", "output": "컴퓨터에는 다음과 같은 이미지 파일들이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 524, "source": "제목투영편을 멋있게 잘 만든다.", "output": "제목 투영편을 멋있게 잘 만든다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 525, "source": "우의 그림들을 리용하여 투영편들을 특색있게 구성한다.", "output": "위의 그림들을 이용하여 투영편들을 특색 있게 구성한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 526, "source": "입장, 소리, 동화 등 현시효과를 잘 주어야 한다.", "output": "입장, 소리, 동화 등 현시효과를 잘 주어야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 527, "source": "매 투영편들의 절환효과를 잘 구성한다.", "output": "매 슬라이드의 전환 효과를 잘 구성한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 528, "source": "선전물을 현시해보고 이름을 달아 파일로 보관한다.", "output": "홍보물을 표시해 보고 이름을 달아 파일로 보관한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 529, "source": "우리는 화상편집기에서 그린 그림과 선전물에서 만든 선전물을 윷놀이 판, 생일축하, 분단의 자랑 등과 같이 이름을 붙여 콤퓨터에 보관시켰다.", "output": "우리는 화상편집기에서 그린 그림과 선전물에서 만든 선전물을 윷놀이 판, 생일축하, 분단의 자랑 등과 같이 이름을 붙여 컴퓨터에 보관시켰다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 530, "source": "콤퓨터에서는 이름을 가지고 기억된것을 파일이라고 한다.", "output": "컴퓨터에서는 이름을 가지고 기억된 것을 파일이라고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 531, "source": "이것들은 콤퓨터의 보관장소인 하드디스크에 들어있다.", "output": "이것들은 컴퓨터의 보관 장소인 하드디스크에 들어 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 532, "source": "파일에는 어떤 종류의 파일들이 있는가?", "output": "파일에는 어떤 종류의 파일들이 있는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 533, "source": "파일에는 그림파일, 선전물파일, 문서파일, 노래파일, 영화파일, 전자오락파일 등이 있다.", "output": "파일에는 그림 파일, 선전물 파일, 문서 파일, 노래 파일, 영화 파일, 전자오락 파일 등이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 534, "source": "파일은 그 내용에 따라 여러가지 그림기호로 표시된다.", "output": "파일은 그 내용에 따라 여러 가지 그림 기호로 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 535, "source": "파일의 이름뒤에 점 다음에 있는 세개의 글자는 그림과 함께 그 파일이 그림파일인지, 선전물파일인지, 노래파일인지 등을 나타낸다.", "output": "파일의 이름 뒤에 점 다음에 있는 세 개의 글자는 그림과 함께 그 파일이 그림 파일인지, 선전물 파일인지, 노래 파일인지 등을 나타낸다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 536, "source": "이 세개의 글자를 파일의 확장자라고 한다.", "output": "이 세 개의 글자를 파일의 확장자라고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 537, "source": "우리는 그림이나 선전물을 파일로 보관시킬 때 노란색의 서류가방모양을 가진 것들을 보았다.", "output": "우리는 그림이나 선전물을 파일로 보관시킬 때 노란색의 서류 가방 모양을 가진 것들을 보았다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 538, "source": "이것이 서류철이라고 하는 파일기억장소이다.", "output": "이것이 폴더라고 하는 파일 저장 공간이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 539, "source": "그러면 서류철이 어떤것인가를 좀더 자세하게 보기로 하자.", "output": "그러면 서류철이 어떤 것인가를 좀 더 자세하게 보기로 하자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 540, "source": "책장에 책을 꽂아넣을 때 어떻게 꽂아넣어야 필요할 때 제꺽 찾아볼수 있는가?", "output": "책장에 책을 꽂아 넣을 때 어떻게 꽂아 넣어야 필요할 때 제꺽 찾아볼 수 있는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 541, "source": "책장을 몇개의 칸으로 가른다.", "output": "책장을 몇 개의 칸으로 가른다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 542, "source": "그리고 매 칸에 국어, 수학, 콤퓨터, 영어 이렇게 이름을 붙여놓는다.", "output": "그리고 매 칸에 국어, 수학, 컴퓨터, 영어 이렇게 이름을 붙여 놓는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 543, "source": "다음 국어칸에는 국어책을, 수학칸에는 수학책을, 콤퓨터칸에는 콤퓨터책을, 영어칸에는 영어책을 넣으면 필요한 책을 쉽게 찾아볼수 있다.", "output": "다음 국어칸에는 국어책을, 수학칸에는 수학책을, 컴퓨터칸에는 컴퓨터책을, 영어칸에는 영어책을 넣으면 필요한 책을 쉽게 찾아볼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 544, "source": "콤퓨터에 파일을 보관시킬 때도 이와 마찬가지로 할수 있다.", "output": "컴퓨터에 파일을 보관시킬 때도 이와 마찬가지로 할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 545, "source": "그리고 매 칸에 서로 어떤 련관이 있는 파일들을 보관하여놓으면 쉽게 찾아볼수 있을것이다.", "output": "그리고 매 칸에 서로 어떤 연관이 있는 파일들을 보관하여 놓으면 쉽게 찾아볼 수 있을 것이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 546, "source": "서류철은 노란색의 서류가방모양의 그림기호로 표시한다.", "output": "서류철은 노란색의 서류 가방 모양의 그림 기호로 표시한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 547, "source": "책장에서 수학칸도 교과서칸, 학습장칸, 문제풀이칸, 참고서 칸으로 갈라놓으면 더 좋을것이다.", "output": "책장에서 수학 칸도 교과서 칸, 학습장 칸, 문제풀이 칸, 참고서 칸으로 갈라놓으면 더 좋을 것이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 548, "source": "마찬가지로 서류철도 여러개의 칸으로 가르고 매 칸에 그림, 선전물, 노래과 같이 이름을 붙여놓고 매 칸에 알맞는 파일을 보관하여놓으면 더 쉽게 찾을수 있다.", "output": "마찬가지로 서류철도 여러 개의 칸으로 나누고 매 칸에 그림, 선전물, 노래와 같이 이름을 붙여놓고 매 칸에 알맞은 파일을 보관해 놓으면 더 쉽게 찾을 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 549, "source": "이와 같이 그림, 선전물, 노래으로 이름붙여놓은 파일보관장소를 서류철의 부분서류철이라고 한다.", "output": "이와 같이 그림, 선전물, 노래로 이름 붙여 놓은 파일 보관 장소를 서류철의 부분 서류철이라고 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 550, "source": "부분서류철도 그림기호로 표시한다.", "output": "부분 서류철도 그림 기호로 표시한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 551, "source": "콤퓨터에는 여러개의 서류철과 부분서류철이 있다.", "output": "컴퓨터에는 여러 개의 폴더와 하위 폴더가 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 552, "source": "콤퓨터의 파일보관장소가 어떤 모양으로 되여있는가를 그림으로 나타내면 다음과 같다.", "output": "컴퓨터의 파일보관장소가 어떤 모양으로 되어 있는가를 그림으로 나타내면 다음과 같다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 553, "source": "여기서 보는바와 같이 서류철과 부분서류철은 나무구조를 가진다.", "output": "여기서 보는 바와 같이 서류철과 부분 서류철은 나무 구조를 가진다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 554, "source": "화상편집기, 선전물의 파일보관 또는 열기대화칸에 나오는 파일과 서류철들을 찾아보고 그림파일, 선전물파일을 그림기호와 확장자로 알아보아라.", "output": "이미지 편집기, 프레젠테이션의 파일 저장 또는 열기 대화상자에 나오는 파일과 폴더들을 찾아보고 그림 파일, 프레젠테이션 파일을 아이콘과 확장자로 알아보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 555, "source": "화상편집기에서 그린 그림과 선전물에서 만든 선전물파일이 어느 서류철에 보관되여있는가를 확인하여보아라.", "output": "이미지편집기에서 그린 그림과 선전물에서 만든 선전물파일이 어느 폴더에 보관되어 있는지를 확인하여 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 556, "source": "콤퓨터에는 많은 파일들과 서류철들이 있다.", "output": "컴퓨터에는 많은 파일들과 폴더들이 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 557, "source": "여기에는 우리가 화상편집기를 리용하여 그린 그림파일, 선전물을 리용하여 만든 선전물파일들도 있으며 콤퓨터에 원래 들어있는 서류철들이나 파일들도 있다.", "output": "여기에는 우리가 화상편집기를 이용하여 그린 그림파일, 선전물을 이용하여 만든 선전물파일들도 있으며 컴퓨터에 원래 들어 있는 폴더나 파일들도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 558, "source": "콤퓨터에 들어있는 파일들과 서류철들을 어디에서 찾아볼수 있는가?", "output": "컴퓨터에 들어 있는 파일들과 서류철들을 어디에서 찾아볼 수 있는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 559, "source": "콤퓨터에 있는 파일열람기창문에 들어가 면 콤퓨터에 있는 파일과 서류철들을 다 볼수 있다.", "output": "컴퓨터에 있는 파일열람기창문에 들어가면 컴퓨터에 있는 파일과 서류철들을 다 볼 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 560, "source": "여기서는 서류철이나 파일을 볼수도 있고 그림파일이나 선전물파일, 노래파일을 실행시켜볼수도 있다.", "output": "여기서는 서류철이나 파일을 볼 수도 있고 그림 파일이나 선전물 파일, 노래 파일을 실행시켜 볼 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 561, "source": "그리고 필요한 파일과 꼭같은 파일을 만들거나 새로운 서류철을 만들수도 있다.", "output": "그리고 필요한 파일과 똑같은 파일을 만들거나 새로운 폴더를 만들 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 562, "source": "또한 필요없는 서류철이나 파일을 없앨수도 있다.", "output": "또한 필요 없는 서류철이나 파일을 없앨 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 563, "source": "우리가 선전물에서 만든 생일축하장이라는 파일은 어떻게 찾아볼수 있는가?", "output": "우리가 선전물에서 만든 생일축하장이라는 파일은 어떻게 찾아볼 수 있는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 564, "source": "파일열람기창문의 서류철목록칸에서 나의 서류철을 찰칵한다.", "output": "파일 탐색기 창의 폴더 목록 칸에서 나의 폴더를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 565, "source": "그러면 파일목록칸에 선전물에서 만든 생일축하장이나 분단의 자랑파일과 같은 자기가 이전에 만든 파일들이 나타난다.", "output": "그러면 파일 목록 칸에 선전물에서 만든 생일 축하장이나 분단의 자랑 파일과 같은 자기가 이전에 만든 파일들이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 566, "source": "파일목록칸에서 생일축하장이라는 파일을 찾아 실행시켜본다.", "output": "파일 목록 칸에서 생일 축하장이라는 파일을 찾아 실행시켜 본다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 567, "source": "파일을 실행시킨다는것은 파일이름을 두번찰칵하는것을 말한다.", "output": "파일을 실행시킨다는 것은 파일 이름을 두 번 클릭하는 것을 말한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 568, "source": "이렇게 하면 선전물 생일축하장이 현시된다.", "output": "이렇게 하면 선전물 생일축하장이 현시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 569, "source": "나의 서류철이 아닌 서류철에 있는 파일들을 찾아보려면 어떻게 해야 하는가?", "output": "나의 서류철이 아닌 서류철에 있는 파일들을 찾아보려면 어떻게 해야 하는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 570, "source": "서류철목록칸에서 나의 콤퓨터를 찰칵한다.", "output": "폴더 목록 칸에서 나의 컴퓨터를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 571, "source": "나의 콤퓨터서류철앞의 + 기호는 그 서류철에 부분서류철이 있다는 표시이다.", "output": "나의 컴퓨터폴더 앞의 + 기호는 그 폴더에 하위폴더가 있다는 표시이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 572, "source": "이때  +기호가  -기호로 변하면서 그아래에 부분서류철들이 표시된다.", "output": "이때 +기호가 -기호로 변하면서 그 아래에 부분 서류철들이 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 573, "source": "그림파일 해바라기와 선전물파일 분단의 자랑을 파일열람기창문에서 찾아 실행시켜보아라.", "output": "그림 파일 해바라기와 선전물 파일 분단의 자랑을 파일 탐색기 창에서 찾아 실행시켜 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 574, "source": "또 이 파일들을 화상편집기와 선전물의 열기대화칸에서 열어보아라.", "output": "또 이 파일들을 이미지편집기와 선전물의 열기대화상자에서 열어 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 575, "source": "무엇을 알수 있는가?", "output": "무엇을 알 수 있는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 576, "source": "화상편집기에서 빨간 사과 한알을 그리고 빨간 사과라는 이름으로 보관시킬 때 이 파일이 어느 서류철에 보관되는가 알아보고 파일열람기창문에서 실행시켜보아라.", "output": "이미지 편집기에서 빨간 사과 한 알을 그리고 빨간 사과라는 이름으로 저장할 때 이 파일이 어느 폴더에 저장되는지 알아보고 파일 탐색기 창에서 실행시켜 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 577, "source": "우리가 만든 그림파일이나 선전물파일들은 어느 서류철에 보관되는가?", "output": "우리가 만든 그림 파일이나 선전물 파일들은 어느 폴더에 보관되는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 578, "source": "우리가 만든 그림이나 선전물은 나의 서류철에 보관된다.", "output": "우리가 만든 그림이나 선전물은 나의 서류철에 보관된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 579, "source": "그러나 필요하면 자기의 서류철을 새로 만들어놓고 거기에 그림이나 선전물 같은것을 보관시킬수도 있다.", "output": "그러나 필요하면 자기의 서류철을 새로 만들어 놓고 거기에 그림이나 선전물 같은 것을 보관시킬 수도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 580, "source": "새로운 서류철을 만들어보자.", "output": "새로운 서류철을 만들어 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 581, "source": "례를 들어 나의 서류철에 새로운 서류철 나의 그림을 만들기로 하자.", "output": "예를 들어 나의 서류철에 새로운 서류철 나의 그림을 만들기로 하자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 582, "source": "파일열람기창문의 나의 서류철을 두번찰칵하면 파일목록칸에 나의 서류철안에 있는 서류철들과 파일들이 표시된다.", "output": "파일탐색기 창의 내 폴더를 두 번 클릭하면 파일 목록 칸에 내 폴더 안에 있는 폴더들과 파일들이 표시된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 583, "source": "나의 서류철안에 부분서류철 나의 그림이 생겼는가를 확인한다.", "output": "나의 서류철 안에 부분 서류철 나의 그림이 생겼는지를 확인한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 584, "source": "이제 부분서류철 나의 그림에 나의 서류철에 들어있는 파일들을 복사하 여보자.", "output": "이제 부분 서류철 나의 그림에 나의 서류철에 들어 있는 파일들을 복사해 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 585, "source": "먼저 나의 서류철을 찰칵하고 파일목록칸에서 그림파일 빨간 사과를 오른쪽찰칵한다.", "output": "먼저 나의 서류철을 클릭하고 파일 목록 칸에서 그림 파일 빨간 사과를 오른쪽 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 586, "source": "그리고 지름차림표에서 복사지령을 찰칵한다.", "output": "그리고 팝업 메뉴에서 복사 명령을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 587, "source": "다음 서류철목록칸에서 서류철 나의 그림을 오른쪽찰칵하여 나타나는 지름차림표에서 붙이기지령을 찰칵한다.", "output": "다음 폴더 목록 칸에서 폴더 나의 그림을 오른쪽 클릭하여 나타나는 바로 가기 메뉴에서 붙여넣기 명령을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 588, "source": "서류철 나의 그림을 찰칵하고 파일목록칸에 그림파일 빨간 사과가 복사 되였는가를 확인한다.", "output": "폴더 나의 그림을 찰칵하고 파일목록칸에 그림파일 빨간 사과가 복사되었는가를 확인한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 589, "source": "필요없는 서류철을 지으려면 어떻게 해야 하는가?", "output": "필요 없는 서류철을 지으려면 어떻게 해야 하는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 590, "source": "서류철 나의 그림을 지워보자.", "output": "서류철 나의 그림을 지워 보자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 591, "source": "서류철 나의 그림을 오른쪽찰칵하여 지름차림표를 펼치고 회수통에로 이동지령을 실행한다.", "output": "폴더 나의 그림을 오른쪽 클릭하여 바로가기 메뉴를 펼치고 휴지통으로 이동 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 592, "source": "그러면 회수통에로 이동-파일열람기대화칸이 나타나는데 여기서 회수통단추를 찰칵한다.", "output": "그러면 휴지통으로 이동-파일탐색기대화창이 나타나는데 여기서 휴지통단추를 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 593, "source": "파일열람기의 서류철목록칸에 있는 회수통을 찰칵하여 서류철 나의 그림이 정말 회수통에 들어갔는가를 확인한다.", "output": "파일탐색기의 폴더목록창에 있는 휴지통을 클릭하여 폴더 내 그림이 정말 휴지통에 들어갔는지를 확인한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 594, "source": "회수통에 들어간 서류철을 살리려면 어떻게 해야 하는가?", "output": "휴지통에 들어간 서류철을 살리려면 어떻게 해야 하는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 595, "source": "회수통이라는것은 교실이나 집에 있는 휴지통과 같은 기능을 수행하는 한개의 서류철이다.", "output": "회수통이라는 것은 교실이나 집에 있는 휴지통과 같은 기능을 수행하는 한 개의 서류철이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 596, "source": "그러므로 여기에 잘못 버렸던 파일이나 서류철은 다시 제자리에 옮겨놓을수 있다.", "output": "그러므로 여기에 잘못 버렸던 파일이나 서류철은 다시 제자리에 옮겨놓을 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 597, "source": "그러자면 다음과 같이 조작한다.", "output": "그러자면 다음과 같이 조작한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 598, "source": "회수통을 찰칵하고 파일목록칸에 나타나는 서류철 나의 그림을 오른쪽 찰칵하여 나타나는 지름차림표에서 되살리기지령을 찰칵한다.", "output": "휴지통을 클릭하고 파일목록칸에 나타나는 폴더 나의 그림을 오른쪽 클릭하여 나타나는 바로가기메뉴에서 복원명령을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 599, "source": "나의 서류철안에 이 서류철이 있는가를 확인하여보아라.", "output": "나의 서류철 안에 이 서류철이 있는지를 확인하여 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 600, "source": "새 서류철은 파일보관대화칸에서도 만들수 있다.", "output": "새 서류철은 파일 보관 대화 칸에서도 만들 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 601, "source": "파일보관대화칸의 새 서류철 그림기호를 찰칵한다.", "output": "파일 보관 대화창의 새 폴더 아이콘을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 602, "source": "그러면 새 서류철 대화칸이 나타나는데 이름칸에 이름을 례를 들어 기발이라고 입력하고 확인단추를 찰칵하면 기발이라는 이름을 가진 서류철이 생겨난다.", "output": "그러면 새 폴더 대화창이 나타나는데 이름칸에 이름을 예를 들어 기발이라고 입력하고 확인 단추를 클릭하면 기발이라는 이름을 가진 폴더가 생겨난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 603, "source": "그다음 파일을 보관시키면 기발서류철에 보관된다.", "output": "그다음 파일을 보관시키면 기발서류철에 보관된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 604, "source": "파일이나 서류철을 기억시키는 장치에는 하드디스크밖에도 여러가지가 있다.", "output": "파일이나 서류철을 기억시키는 장치에는 하드디스크 밖에도 여러 가지가 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 605, "source": "여기서는 여러가지 외부기억기들의 다루기에 대하여 보기로 한다.", "output": "여기서는 여러 가지 외부 기억 장치들의 다루기에 대하여 보기로 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 606, "source": "휴대용기억기란 어떤 기억기인가?", "output": "휴대용 기억장치란 어떤 기억장치인가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 607, "source": "어떤것들이 있는가?", "output": "어떤 것들이 있는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 608, "source": "휴대용기억기는 하드디스크와는 달리 사용자들이 가지고 다니면서 자료들을 보관시키거나 리용할수 있는 편리한 기억기이다.", "output": "휴대용기억기는 하드디스크와는 달리 사용자들이 가지고 다니면서 자료들을 보관시키거나 이용할 수 있는 편리한 기억기이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 609, "source": "휴대용기억기에는 기억용량이나 사용목적에 따라 여러가지 종류가 있다.", "output": "휴대용 기억 장치에는 기억 용량이나 사용 목적에 따라 여러 가지 종류가 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 610, "source": "휴대용기억기의 자료를 리용하거나 거기에 자료를 보관하려면 콤퓨터본체에 붙어있는 휴대용기억기련결홈에 휴대용기억기를 꽂는다.", "output": "휴대용 기억 장치의 자료를 이용하거나 거기에 자료를 보관하려면 컴퓨터 본체에 붙어 있는 휴대용 기억 장치 연결 홈에 휴대용 기억 장치를 꽂는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 611, "source": "그러면 다음과 같은 대화칸이 나타난다.", "output": "그러면 다음과 같은 대화칸이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 612, "source": "여기서 확인단추를 찰칵한다.", "output": "여기서 확인 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 613, "source": "과제띠에 휴대용기억기 그림기호가 나타난다.", "output": "작업 표시줄에 USB 메모리 아이콘이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 614, "source": "파일열람기를 펼치면 다음과 같이 휴대용기억기그림기호가 나타난다.", "output": "파일탐색기를 열면 다음과 같이 이동식 저장장치 아이콘이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 615, "source": "휴대용기억기에 들어있는 내용을 보려면 그 그림기호를 두번찰칵하면 된다.", "output": "USB 메모리에 들어 있는 내용을 보려면 그 아이콘을 두 번 클릭하면 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 616, "source": "그러면 휴대용기억기에 들어있는 내용들이 파일목록칸에 나타나는데 이때 필요한것을 실행시키면 된다.", "output": "그러면 휴대용 기억 장치에 들어 있는 내용들이 파일 목록 칸에 나타나는데 이때 필요한 것을 실행시키면 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 617, "source": "콤퓨터의 하드디스크에 들어있는 내용 례를 들어 우리가 만든 선전물 분단의자랑을 휴대용기억기에 보관시키려면 다음과 같이 조작해야 한다.", "output": "컴퓨터의 하드디스크에 들어 있는 내용, 예를 들어 우리가 만든 선전물 분단의 자랑을 휴대용 기억기에 보관시키려면 다음과 같이 조작해야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 618, "source": "휴대용기억기의 내용을 하드디스크에 넣으려면 어떻게 해야 하겠는가?", "output": "휴대용 기억 장치의 내용을 하드디스크에 넣으려면 어떻게 해야 하겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 619, "source": "휴대용기억기의 내용을 지우는것도 파일열람기에서 파일이나 서류철을 지우는 방법과 꼭같다.", "output": "USB 메모리의 내용을 지우는 것도 파일 탐색기에서 파일이나 폴더를 지우는 방법과 똑같다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 620, "source": "휴대용기억기에 새로운 서류철도 만들수 있다.", "output": "USB에 새로운 폴더도 만들 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 621, "source": "휴대용기억기의 내용을 말끔히 지우는 방법의 한가지인 초기화를 보기로 하자.", "output": "휴대용 기억기의 내용을 말끔히 지우는 방법의 한 가지인 초기화를 보기로 하자.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 622, "source": "파일열람기창문에서 휴대용기억기를 오른쪽찰칵하여 나타나는 지름차림표에서 초기화지령을 실행한다.", "output": "파일탐색기 창에서 USB 메모리를 마우스 오른쪽 버튼으로 클릭하여 나타나는 바로가기 메뉴에서 포맷 명령을 실행한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 623, "source": "그러면 그림과 같은 대화칸이 나타난다.", "output": "그러면 그림과 같은 대화칸이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 624, "source": "여기서 해당한 선택을 할수 있다.", "output": "여기서 해당한 선택을 할 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 625, "source": "확인단추를 찰칵하면 초기화 과정을 띠형식으로 보여준다.", "output": "확인 버튼을 클릭하면 초기화 과정을 막대 형식으로 보여준다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 626, "source": "휴대용기억기를 콤퓨터본체에서 뽑을 때 주의하여야 한다.", "output": "USB를 컴퓨터 본체에서 뽑을 때 주의하여야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 627, "source": "과제띠의 휴대용기억기그림기호를 오른쪽찰칵하면 휴대용기억장치 안전제거라는 통보칸이 나타난다.", "output": "작업 표시줄의 USB 아이콘을 오른쪽 클릭하면 USB 안전 제거라는 알림창이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 628, "source": "이 통보칸을 찰칵하여 나타나는 휴대용기 억장치 안전제거 대화칸에서 안전한 제거단추를 찰칵한다.", "output": "이 알림창을 클릭하여 나타나는 이동식 저장 장치 안전 제거 대화상자에서 안전한 제거 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 629, "source": "다음 휴대용기억기를 뽑는다.", "output": "다음 휴대용 기억기를 뽑는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 630, "source": "빛디스크란 어떤 기억장치인가?", "output": "광디스크란 어떤 기억장치인가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 632, "source": "우리는 일상생활에서 빛디스크를 많이 리용하고있다.", "output": "우리는 일상생활에서 광디스크를 많이 이용하고 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 633, "source": "빛디스크는 휴대용기억기와 마찬가지로 파일이나 서류철을 기억시키는 장치이다.", "output": "광디스크는 휴대용 메모리와 마찬가지로 파일이나 폴더를 저장하는 장치이다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 634, "source": "빛디스크에는 파일이나 서류철을 한번만 기억시킬수 있는 CD-ROM과 여러번 지우고 기억시킬수 있는 CD-RW가 있으며 많은 자료를 기억시킬수 있는 DVD도 있다.", "output": "광디스크에는 파일이나 서류철을 한 번만 기억시킬 수 있는 CD-ROM과 여러 번 지우고 기억시킬 수 있는 CD-RW가 있으며 많은 자료를 기억시킬 수 있는 DVD도 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 635, "source": "DVD는 CD보다 더 많은 파일이나 서류철을 기억시킬수 있다.", "output": "DVD는 CD보다 더 많은 파일이나 서류철을 기억시킬 수 있다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 636, "source": "빛디스크를 리용하려면 콤퓨터의 본체에 있는 빛디스크구동기에 빛디스크를 넣는다.", "output": "광디스크를 이용하려면 컴퓨터의 본체에 있는 광디스크구동기에 광디스크를 넣는다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 637, "source": "그러면 다음의 대화칸이 나타난다.", "output": "그러면 다음의 대화 칸이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 638, "source": "확인 단추를 찰칵한다.", "output": "확인 버튼을 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 639, "source": "그러면 탁상면과 파일열람기에 빛디스크그림기호가 나타난다.", "output": "그러면 바탕화면과 파일탐색기에 CD 아이콘이 나타난다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 640, "source": "빛디스크의 자료를 어떻게 볼수 있겠는가?", "output": "광디스크의 자료를 어떻게 볼 수 있겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 641, "source": "파일열람기에서 빛디스크그림기호를 두번찰칵한다.", "output": "파일 탐색기에서 광디스크 아이콘을 두 번 클릭한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 642, "source": "그러면 파일목록칸에 그안의 내용이 표시되는데 그것들을 실행시키면 된다.", "output": "그러면 파일 목록 칸에 그 안의 내용이 표시되는데 그것들을 실행시키면 된다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 643, "source": "DVD나 CD에 파일이나 서류철을 넣으려면 특수한 빛디스크쓰기장치가 있어야한다.", "output": "DVD나 CD에 파일이나 서류철을 넣으려면 특수한 광디스크 기록 장치가 있어야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 644, "source": "그러므로 콤퓨터의 자료를 빛디스크에 넣는 조작은 이 장치가 없이는 할수 없다.", "output": "그러므로 컴퓨터의 자료를 광디스크에 넣는 조작은 이 장치가 없이는 할 수 없다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 645, "source": "빛디스크의 내용을 콤퓨터의 하드디스크에 넣으려면 어떻게 하여야 하겠는가?", "output": "광디스크의 내용을 컴퓨터의 하드디스크에 넣으려면 어떻게 하여야 하겠는가?", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 646, "source": "빛디스크를 뽑을 때에는 빛디스크그림기호를 오른쪽찰칵하여 나타나는 대화칸에서 꺼내기지령을 실행하여야 한다.", "output": "광디스크를 뽑을 때에는 광디스크 아이콘을 오른쪽 클릭하여 나타나는 대화상자에서 꺼내기 명령을 실행하여야 한다.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 647, "source": "화상편집기에서 그린 그림을 휴대용기억기에 넣어보아라.", "output": "이미지편집기에서 그린 그림을 USB에 넣어 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 648, "source": "선전물에서 만든 선전물을 휴대용기억기에 넣어보아라.", "output": "선전물에서 만든 선전물을 USB에 넣어 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 649, "source": "휴대용기억기를 초기화하여보아라.", "output": "USB 메모리를 초기화해 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 650, "source": "휴대용기억기의 자료를 콤퓨터의 하드디스크에 넣어보아라.", "output": "USB 메모리의 자료를 컴퓨터의 하드디스크에 넣어 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 651, "source": "휴대용기억기에 새로운 서류철을 만들어보아라.", "output": "USB 메모리에 새로운 폴더를 만들어 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 652, "source": "빛디스크의 자료를 실행시켜보아라.", "output": "광디스크의 자료를 실행시켜 보아라.", "status": "ok"}
+{"textbook": "ComputerTextbook1", "line": 653, "source": "빛디스크의 자료를 하드디스크에 넣어보아라.", "output": "광디스크의 자료를 하드디스크에 넣어 보아라.", "status": "ok"}
