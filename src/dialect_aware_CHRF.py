@@ -2,8 +2,8 @@
 Dialect-aware chrF3 (D-chrF3) for every system on both test sets.
 
 Input : ../output/model_translation_results/{testset}/{system}_{testset}.tsv
-Output: ../output/evaluation/dchrf3/{system}_{testset}_dchrf3.tsv   one score per sentence
-        ../output/evaluation/dchrf3_scores.csv                     mean per system x test set
+Output: ../output/model_translation_evaluation/dchrf3/{system}_{testset}_dchrf3.tsv   one score per sentence
+        ../output/model_translation_evaluation/dchrf3_scores.csv                     mean per system x test set
 
 Which n-gram occurrences should be allowed to contribute to the score at all?
 
