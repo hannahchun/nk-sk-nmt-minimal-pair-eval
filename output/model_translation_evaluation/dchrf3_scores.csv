@@ -1,0 +1,13 @@
+testset,system,n,D-chrF3
+minimal_pair_testset,copy,2480,39.05
+minimal_pair_testset,baseline,2480,27.59
+minimal_pair_testset,aug_1.0x,2480,33.87
+minimal_pair_testset,aug_2.0x,2480,33.96
+minimal_pair_testset,aug_3.0x,2480,35.98
+minimal_pair_testset,aug_4.0x,2480,35.77
+original_testset,copy,8703,7.61
+original_testset,baseline,8703,19.62
+original_testset,aug_1.0x,8703,19.58
+original_testset,aug_2.0x,8703,19.25
+original_testset,aug_3.0x,8703,19.58
+original_testset,aug_4.0x,8703,19.34

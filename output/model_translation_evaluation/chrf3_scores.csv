@@ -1,0 +1,13 @@
+testset,system,n,chrF3_corpus,chrF3_sent_ws
+minimal_pair_testset,copy,2480,89.11,79.40
+minimal_pair_testset,baseline,2480,47.13,53.43
+minimal_pair_testset,aug_1.0x,2480,57.07,62.22
+minimal_pair_testset,aug_2.0x,2480,58.03,62.85
+minimal_pair_testset,aug_3.0x,2480,59.67,64.30
+minimal_pair_testset,aug_4.0x,2480,59.30,63.89
+original_testset,copy,8703,22.89,27.38
+original_testset,baseline,8703,26.44,33.15
+original_testset,aug_1.0x,8703,26.72,33.39
+original_testset,aug_2.0x,8703,26.40,33.14
+original_testset,aug_3.0x,8703,26.77,33.36
+original_testset,aug_4.0x,8703,26.59,33.16
